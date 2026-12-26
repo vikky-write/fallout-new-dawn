@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = NCR
+controller = NCR
+add_core = NCR
+
+trade_goods = wool
+terrain = steppe
+life_rating = 20
+

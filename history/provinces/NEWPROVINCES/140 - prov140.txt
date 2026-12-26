@@ -1,0 +1,15 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = NVG
+controller = NVG
+add_core = NVG
+
+trade_goods = precious_metal
+terrain = urban
+life_rating = 30
+
+state_building = {
+    level = 1
+    building = liquor_distillery
+    upgrade = yes
+}

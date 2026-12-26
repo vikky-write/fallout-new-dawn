@@ -1,0 +1,21 @@
+#From;To;Type;Through;Data;Comment
+# Blue lines
+46;56;impassable;0;0;Blue line
+46;53;impassable;0;0;Blue line
+46;42;impassable;0;0;Blue line
+46;36;impassable;0;0;Blue line
+46;30;impassable;0;0;Blue line
+46;45;impassable;0;0;Blue line
+46;51;impassable;0;0;Blue line
+60;51;impassable;0;0;Blue line
+60;62;impassable;0;0;Blue line
+70;62;impassable;0;0;Blue line
+70;57;impassable;0;0;Blue line
+70;49;impassable;0;0;Blue line
+70;55;impassable;0;0;Blue line
+70;72;impassable;0;0;Blue line
+106;114;impassable;0;0;Blue line
+101;114;impassable;0;0;Blue line
+101;113;impassable;0;0;Blue line
+130;114;impassable;0;0;Blue line
+130;109;impassable;0;0;Blue line

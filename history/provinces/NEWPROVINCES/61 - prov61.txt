@@ -1,0 +1,8 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+owner = NCR
+controller = NCR
+add_core = NCR
+trade_goods = timber
+terrain = mountain
+life_rating = 20
+

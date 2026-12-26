@@ -1,0 +1,11 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+
+owner = ENC
+controller = ENC
+add_core = ENC
+
+trade_goods = fish
+terrain = forest
+life_rating = 25
+

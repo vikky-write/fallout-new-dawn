@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = KHA
+controller = KHA
+add_core = KHA
+
+trade_goods = cattle
+terrain = desert
+life_rating = 20
+

@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = NCR
+controller = NCR
+add_core = NCR
+
+trade_goods = fish
+terrain = coastal_desert
+life_rating = 20
+

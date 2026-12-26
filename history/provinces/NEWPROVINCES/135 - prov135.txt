@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = NVG
+controller = NVG
+add_core = NVG
+
+trade_goods = grain
+terrain = steppe
+life_rating = 25
+

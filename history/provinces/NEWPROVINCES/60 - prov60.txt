@@ -1,0 +1,6 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+trade_goods = timber
+terrain = mountain
+life_rating = 20
+

@@ -1,0 +1,7 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+
+trade_goods = wool
+terrain = steppe
+life_rating = 15
+

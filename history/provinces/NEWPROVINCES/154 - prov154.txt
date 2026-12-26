@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+owner = LEG
+controller = LEG
+add_core = LEG
+
+trade_goods = cattle
+terrain = desert
+life_rating = 20
+
+is_slave = yes

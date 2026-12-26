@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = NCR
+controller = NCR
+add_core = NCR
+
+trade_goods = precious_metal
+terrain = bunker
+life_rating = 20
+

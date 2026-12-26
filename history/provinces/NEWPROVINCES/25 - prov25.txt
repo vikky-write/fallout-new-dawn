@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = SHV
+controller = SHV
+add_core = SHV
+
+trade_goods = grain
+terrain = urban
+life_rating = 35
+

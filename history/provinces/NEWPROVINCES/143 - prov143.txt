@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = BO1
+controller = BO1
+add_core = BO1
+
+trade_goods = iron
+terrain = bunker
+life_rating = 25
+

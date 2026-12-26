@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = A80
+controller = A80
+add_core = A80
+
+trade_goods = iron
+terrain = mountain
+life_rating = 20
+

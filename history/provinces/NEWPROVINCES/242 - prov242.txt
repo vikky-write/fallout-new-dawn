@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = ZIO
+controller = ZIO
+add_core = ZIO
+
+trade_goods = fish
+terrain = coastal_desert
+life_rating = 25
+

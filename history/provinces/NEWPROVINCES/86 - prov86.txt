@@ -1,0 +1,20 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = NCR
+controller = NCR
+add_core = NCR
+
+trade_goods = fish
+terrain = plains
+life_rating = 30
+
+state_building = {
+    level = 1
+    building = liquor_distillery
+    upgrade = yes
+}
+state_building = {
+    level = 1
+    building = cement_factory
+    upgrade = yes
+}

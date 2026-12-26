@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = DNV
+controller = DNV
+add_core = DNV
+
+trade_goods = cattle
+terrain = hills
+life_rating = 25
+

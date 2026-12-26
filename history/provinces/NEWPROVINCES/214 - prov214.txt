@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = NCA
+controller = NCA
+add_core = NCA
+
+trade_goods = sulphur
+terrain = desert
+life_rating = 15
+

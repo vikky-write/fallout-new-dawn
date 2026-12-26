@@ -1,0 +1,11 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = LEG
+controller = LEG
+add_core = LEG
+
+trade_goods = fruit
+terrain = farmlands
+life_rating = 30
+
+is_slave = yes

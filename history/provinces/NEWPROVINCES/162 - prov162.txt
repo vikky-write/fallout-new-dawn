@@ -1,0 +1,10 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+
+owner = WLG
+controller = WLG
+add_core = WLG
+
+trade_goods = fish
+terrain = coastal_desert
+life_rating = 20
+

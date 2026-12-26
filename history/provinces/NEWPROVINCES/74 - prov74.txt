@@ -1,0 +1,24 @@
+#Made with Vic2 Map Maker Tool by Dotdot :) 
+owner = NCR
+controller = NCR
+add_core = NCR
+
+trade_goods = fish
+terrain = urban
+life_rating = 35
+
+state_building = {
+    level = 1
+    building = small_arms_factory
+    upgrade = yes
+}
+state_building = {
+    level = 1
+    building = ammunition_factory
+    upgrade = yes
+}
+state_building = {
+    level = 1
+    building = cement_factory
+    upgrade = yes
+}
