@@ -1,3 +1,4 @@
+# Country type: futuristic
 capital = 140
 primary_culture = vegas_cosmopolitan
 religion = atheist

@@ -40,14 +40,7 @@
     farmers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-6 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+6 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -67,14 +60,7 @@
     farmers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-8 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+8 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -124,14 +110,7 @@
     labourers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-13 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+13 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -161,33 +140,26 @@
     labourers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-16 = { # urban | SHV | 1000000
-    craftsmen = { culture = shi_culture religion = atheist size = 12000 }
-    artisans = { culture = shi_culture religion = atheist size = 150000 }
-    aristocrats = { culture = shi_culture religion = atheist size = 3000 }
-    bureaucrats = { culture = shi_culture religion = atheist size = 6000 }
-    officers = { culture = shi_culture religion = atheist size = 600 }
-    soldiers = { culture = shi_culture religion = atheist size = 6000 }
-    clergymen = { culture = shi_culture religion = atheist size = 12000 }
-    farmers = { culture = shi_culture religion = atheist size = 410400 }
-    craftsmen = { culture = californian religion = protestant size = 8000 }
-    artisans = { culture = californian religion = protestant size = 100000 }
-    aristocrats = { culture = californian religion = protestant size = 2000 }
-    bureaucrats = { culture = californian religion = protestant size = 4000 }
-    officers = { culture = californian religion = protestant size = 400 }
-    soldiers = { culture = californian religion = protestant size = 4000 }
-    clergymen = { culture = californian religion = protestant size = 8000 }
-    farmers = { culture = californian religion = protestant size = 273600 }
+16 = { # urban | SHV | 450000
+    craftsmen = { culture = shi_culture religion = atheist size = 4800 }
+    artisans = { culture = shi_culture religion = atheist size = 110000 }
+    aristocrats = { culture = shi_culture religion = atheist size = 1200 }
+    bureaucrats = { culture = shi_culture religion = atheist size = 2400 }
+    officers = { culture = shi_culture religion = atheist size = 240 }
+    soldiers = { culture = shi_culture religion = atheist size = 2400 }
+    clergymen = { culture = shi_culture religion = atheist size = 4800 }
+    farmers = { culture = shi_culture religion = atheist size = 164160 }
+    craftsmen = { culture = californian religion = protestant size = 3200 }
+    artisans = { culture = californian religion = protestant size = 40000 }
+    aristocrats = { culture = californian religion = protestant size = 800 }
+    bureaucrats = { culture = californian religion = protestant size = 1600 }
+    officers = { culture = californian religion = protestant size = 160 }
+    soldiers = { culture = californian religion = protestant size = 1600 }
+    clergymen = { culture = californian religion = protestant size = 3200 }
+    farmers = { culture = californian religion = protestant size = 109440 }
 }
 
-17 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+17 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -197,14 +169,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-18 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+18 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -224,14 +189,7 @@
     farmers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-20 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+20 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -241,42 +199,42 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-21 = { # urban | SHV | 1000000
-    craftsmen = { culture = shi_culture religion = atheist size = 12000 }
-    artisans = { culture = shi_culture religion = atheist size = 150000 }
-    aristocrats = { culture = shi_culture religion = atheist size = 3000 }
-    bureaucrats = { culture = shi_culture religion = atheist size = 6000 }
-    officers = { culture = shi_culture religion = atheist size = 600 }
-    soldiers = { culture = shi_culture religion = atheist size = 6000 }
-    clergymen = { culture = shi_culture religion = atheist size = 12000 }
-    farmers = { culture = shi_culture religion = atheist size = 410400 }
-    craftsmen = { culture = californian religion = protestant size = 8000 }
-    artisans = { culture = californian religion = protestant size = 100000 }
-    aristocrats = { culture = californian religion = protestant size = 2000 }
-    bureaucrats = { culture = californian religion = protestant size = 4000 }
-    officers = { culture = californian religion = protestant size = 400 }
-    soldiers = { culture = californian religion = protestant size = 4000 }
-    clergymen = { culture = californian religion = protestant size = 8000 }
-    farmers = { culture = californian religion = protestant size = 273600 }
+21 = { # urban | SHV | 450000
+    craftsmen = { culture = shi_culture religion = atheist size = 4800 }
+    artisans = { culture = shi_culture religion = atheist size = 110000 }
+    aristocrats = { culture = shi_culture religion = atheist size = 1200 }
+    bureaucrats = { culture = shi_culture religion = atheist size = 2400 }
+    officers = { culture = shi_culture religion = atheist size = 240 }
+    soldiers = { culture = shi_culture religion = atheist size = 2400 }
+    clergymen = { culture = shi_culture religion = atheist size = 4800 }
+    farmers = { culture = shi_culture religion = atheist size = 164160 }
+    craftsmen = { culture = californian religion = protestant size = 3200 }
+    artisans = { culture = californian religion = protestant size = 40000 }
+    aristocrats = { culture = californian religion = protestant size = 800 }
+    bureaucrats = { culture = californian religion = protestant size = 1600 }
+    officers = { culture = californian religion = protestant size = 160 }
+    soldiers = { culture = californian religion = protestant size = 1600 }
+    clergymen = { culture = californian religion = protestant size = 3200 }
+    farmers = { culture = californian religion = protestant size = 109440 }
 }
 
-22 = { # urban | SHV | 1000000
-    craftsmen = { culture = shi_culture religion = atheist size = 12000 }
-    artisans = { culture = shi_culture religion = atheist size = 150000 }
-    aristocrats = { culture = shi_culture religion = atheist size = 3000 }
-    bureaucrats = { culture = shi_culture religion = atheist size = 6000 }
-    officers = { culture = shi_culture religion = atheist size = 600 }
-    soldiers = { culture = shi_culture religion = atheist size = 6000 }
-    clergymen = { culture = shi_culture religion = atheist size = 12000 }
-    farmers = { culture = shi_culture religion = atheist size = 410400 }
-    craftsmen = { culture = californian religion = protestant size = 8000 }
-    artisans = { culture = californian religion = protestant size = 100000 }
-    aristocrats = { culture = californian religion = protestant size = 2000 }
-    bureaucrats = { culture = californian religion = protestant size = 4000 }
-    officers = { culture = californian religion = protestant size = 400 }
-    soldiers = { culture = californian religion = protestant size = 4000 }
-    clergymen = { culture = californian religion = protestant size = 8000 }
-    farmers = { culture = californian religion = protestant size = 273600 }
+22 = { # urban | SHV | 450000
+    craftsmen = { culture = shi_culture religion = atheist size = 4800 }
+    artisans = { culture = shi_culture religion = atheist size = 110000 }
+    aristocrats = { culture = shi_culture religion = atheist size = 1200 }
+    bureaucrats = { culture = shi_culture religion = atheist size = 2400 }
+    officers = { culture = shi_culture religion = atheist size = 240 }
+    soldiers = { culture = shi_culture religion = atheist size = 2400 }
+    clergymen = { culture = shi_culture religion = atheist size = 4800 }
+    farmers = { culture = shi_culture religion = atheist size = 164160 }
+    craftsmen = { culture = californian religion = protestant size = 3200 }
+    artisans = { culture = californian religion = protestant size = 40000 }
+    aristocrats = { culture = californian religion = protestant size = 800 }
+    bureaucrats = { culture = californian religion = protestant size = 1600 }
+    officers = { culture = californian religion = protestant size = 160 }
+    soldiers = { culture = californian religion = protestant size = 1600 }
+    clergymen = { culture = californian religion = protestant size = 3200 }
+    farmers = { culture = californian religion = protestant size = 109440 }
 }
 
 23 = { # rural | ENC | 50000
@@ -289,14 +247,7 @@
     labourers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-24 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+24 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -306,17 +257,58 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-25 = { # urban | SHV | 1000000
-    craftsmen = { culture = shi_culture religion = atheist size = 12000 }
-    artisans = { culture = shi_culture religion = atheist size = 150000 }
-    aristocrats = { culture = shi_culture religion = atheist size = 3000 }
-    bureaucrats = { culture = shi_culture religion = atheist size = 6000 }
-    officers = { culture = shi_culture religion = atheist size = 600 }
-    soldiers = { culture = shi_culture religion = atheist size = 6000 }
-    clergymen = { culture = shi_culture religion = atheist size = 12000 }
-    farmers = { culture = shi_culture religion = atheist size = 410400 }
+25 = { # urban | SHV | 450000
+    craftsmen = { culture = shi_culture religion = atheist size = 4800 }
+    artisans = { culture = shi_culture religion = atheist size = 110000 }
+    aristocrats = { culture = shi_culture religion = atheist size = 1200 }
+    bureaucrats = { culture = shi_culture religion = atheist size = 2400 }
+    officers = { culture = shi_culture religion = atheist size = 240 }
+    soldiers = { culture = shi_culture religion = atheist size = 2400 }
+    clergymen = { culture = shi_culture religion = atheist size = 4800 }
+    farmers = { culture = shi_culture religion = atheist size = 164160 }
+    craftsmen = { culture = californian religion = protestant size = 3200 }
+    artisans = { culture = californian religion = protestant size = 40000 }
+    aristocrats = { culture = californian religion = protestant size = 800 }
+    bureaucrats = { culture = californian religion = protestant size = 1600 }
+    officers = { culture = californian religion = protestant size = 160 }
+    soldiers = { culture = californian religion = protestant size = 1600 }
+    clergymen = { culture = californian religion = protestant size = 3200 }
+    farmers = { culture = californian religion = protestant size = 109440 }
+}
+
+26 = { # rural | NCR | 47500
+    artisans = { culture = west_coast_tribal religion = animist size = 950 }
+    aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
+    bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
+    officers = { culture = west_coast_tribal religion = animist size = 48 }
+    soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
+    clergymen = { culture = west_coast_tribal religion = animist size = 475 }
+    farmers = { culture = west_coast_tribal religion = animist size = 43415 }
+}
+
+27 = { # rural | NCR | 47500
+    artisans = { culture = west_coast_tribal religion = animist size = 950 }
+    aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
+    bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
+    officers = { culture = west_coast_tribal religion = animist size = 48 }
+    soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
+    clergymen = { culture = west_coast_tribal religion = animist size = 475 }
+    farmers = { culture = west_coast_tribal religion = animist size = 43415 }
+}
+
+28 = { # rural | NCR | 47500
+    artisans = { culture = west_coast_tribal religion = animist size = 950 }
+    aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
+    bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
+    officers = { culture = west_coast_tribal religion = animist size = 48 }
+    soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
+    clergymen = { culture = west_coast_tribal religion = animist size = 475 }
+    labourers = { culture = west_coast_tribal religion = animist size = 43415 }
+}
+
+29 = { # urban | NCR | 450000
     craftsmen = { culture = californian religion = protestant size = 8000 }
-    artisans = { culture = californian religion = protestant size = 100000 }
+    artisans = { culture = californian religion = protestant size = 150000 }
     aristocrats = { culture = californian religion = protestant size = 2000 }
     bureaucrats = { culture = californian religion = protestant size = 4000 }
     officers = { culture = californian religion = protestant size = 400 }
@@ -325,14 +317,7 @@
     farmers = { culture = californian religion = protestant size = 273600 }
 }
 
-26 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+30 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -342,31 +327,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-27 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
-    artisans = { culture = west_coast_tribal religion = animist size = 950 }
-    aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
-    bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
-    officers = { culture = west_coast_tribal religion = animist size = 48 }
-    soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
-    clergymen = { culture = west_coast_tribal religion = animist size = 475 }
-    farmers = { culture = west_coast_tribal religion = animist size = 43415 }
-}
-
-28 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+31 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -376,42 +337,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-29 = { # urban | NCR | 1000000
-    craftsmen = { culture = californian religion = protestant size = 20000 }
-    artisans = { culture = californian religion = protestant size = 250000 }
-    aristocrats = { culture = californian religion = protestant size = 5000 }
-    bureaucrats = { culture = californian religion = protestant size = 10000 }
-    officers = { culture = californian religion = protestant size = 1000 }
-    soldiers = { culture = californian religion = protestant size = 10000 }
-    clergymen = { culture = californian religion = protestant size = 20000 }
-    farmers = { culture = californian religion = protestant size = 684000 }
-}
-
-30 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
-    artisans = { culture = west_coast_tribal religion = animist size = 950 }
-    aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
-    bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
-    officers = { culture = west_coast_tribal religion = animist size = 48 }
-    soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
-    clergymen = { culture = west_coast_tribal religion = animist size = 475 }
-    farmers = { culture = west_coast_tribal religion = animist size = 43415 }
-}
-
-31 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+32 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -421,31 +347,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-32 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
-    artisans = { culture = west_coast_tribal religion = animist size = 950 }
-    aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
-    bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
-    officers = { culture = west_coast_tribal religion = animist size = 48 }
-    soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
-    clergymen = { culture = west_coast_tribal religion = animist size = 475 }
-    labourers = { culture = west_coast_tribal religion = animist size = 43415 }
-}
-
-33 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+33 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -455,14 +357,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-34 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+34 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -472,14 +367,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-35 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+35 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -489,14 +377,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-36 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+36 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -506,14 +387,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-37 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+37 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -543,14 +417,7 @@
     farmers = { culture = brotherhood religion = atheist size = 45700 }
 }
 
-40 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+40 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -560,14 +427,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-41 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+41 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -577,14 +437,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-42 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+42 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -594,14 +447,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-43 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+43 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -611,14 +457,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-44 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+44 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -628,14 +467,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-45 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+45 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -655,14 +487,7 @@
     labourers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-47 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+47 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -672,14 +497,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-48 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+48 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -689,14 +507,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-49 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+49 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -706,14 +517,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-50 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+50 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -723,14 +527,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-51 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+51 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -740,14 +537,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-52 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+52 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -757,25 +547,18 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-53 = { # urban | NCR | 1000000
-    craftsmen = { culture = californian religion = protestant size = 20000 }
-    artisans = { culture = californian religion = protestant size = 250000 }
-    aristocrats = { culture = californian religion = protestant size = 5000 }
-    bureaucrats = { culture = californian religion = protestant size = 10000 }
-    officers = { culture = californian religion = protestant size = 1000 }
-    soldiers = { culture = californian religion = protestant size = 10000 }
-    clergymen = { culture = californian religion = protestant size = 20000 }
-    labourers = { culture = californian religion = protestant size = 684000 }
+53 = { # urban | NCR | 450000
+    craftsmen = { culture = californian religion = protestant size = 8000 }
+    artisans = { culture = californian religion = protestant size = 150000 }
+    aristocrats = { culture = californian religion = protestant size = 2000 }
+    bureaucrats = { culture = californian religion = protestant size = 4000 }
+    officers = { culture = californian religion = protestant size = 400 }
+    soldiers = { culture = californian religion = protestant size = 4000 }
+    clergymen = { culture = californian religion = protestant size = 8000 }
+    labourers = { culture = californian religion = protestant size = 273600 }
 }
 
-54 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+54 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -785,14 +568,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-55 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+55 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -802,14 +578,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-56 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+56 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -819,14 +588,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-57 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+57 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -836,14 +598,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-58 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+58 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -853,14 +608,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-59 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+59 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -880,14 +628,7 @@
     labourers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-61 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+61 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -897,25 +638,18 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-62 = { # urban | NCR | 1000000
-    craftsmen = { culture = californian religion = protestant size = 20000 }
-    artisans = { culture = californian religion = protestant size = 250000 }
-    aristocrats = { culture = californian religion = protestant size = 5000 }
-    bureaucrats = { culture = californian religion = protestant size = 10000 }
-    officers = { culture = californian religion = protestant size = 1000 }
-    soldiers = { culture = californian religion = protestant size = 10000 }
-    clergymen = { culture = californian religion = protestant size = 20000 }
-    farmers = { culture = californian religion = protestant size = 684000 }
+62 = { # urban | NCR | 450000
+    craftsmen = { culture = californian religion = protestant size = 8000 }
+    artisans = { culture = californian religion = protestant size = 150000 }
+    aristocrats = { culture = californian religion = protestant size = 2000 }
+    bureaucrats = { culture = californian religion = protestant size = 4000 }
+    officers = { culture = californian religion = protestant size = 400 }
+    soldiers = { culture = californian religion = protestant size = 4000 }
+    clergymen = { culture = californian religion = protestant size = 8000 }
+    farmers = { culture = californian religion = protestant size = 273600 }
 }
 
-63 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+63 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -935,14 +669,7 @@
     farmers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-65 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+65 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -952,14 +679,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-66 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+66 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -979,25 +699,18 @@
     farmers = { culture = desertman religion = atheist size = 6875 }
 }
 
-68 = { # urban | NCR | 1000000
-    craftsmen = { culture = californian religion = protestant size = 20000 }
-    artisans = { culture = californian religion = protestant size = 250000 }
-    aristocrats = { culture = californian religion = protestant size = 5000 }
-    bureaucrats = { culture = californian religion = protestant size = 10000 }
-    officers = { culture = californian religion = protestant size = 1000 }
-    soldiers = { culture = californian religion = protestant size = 10000 }
-    clergymen = { culture = californian religion = protestant size = 20000 }
-    farmers = { culture = californian religion = protestant size = 684000 }
+68 = { # urban | NCR | 450000
+    craftsmen = { culture = californian religion = protestant size = 8000 }
+    artisans = { culture = californian religion = protestant size = 150000 }
+    aristocrats = { culture = californian religion = protestant size = 2000 }
+    bureaucrats = { culture = californian religion = protestant size = 4000 }
+    officers = { culture = californian religion = protestant size = 400 }
+    soldiers = { culture = californian religion = protestant size = 4000 }
+    clergymen = { culture = californian religion = protestant size = 8000 }
+    farmers = { culture = californian religion = protestant size = 273600 }
 }
 
-69 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+69 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1017,14 +730,7 @@
     farmers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-71 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+71 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1034,14 +740,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-72 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+72 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1061,15 +760,15 @@
     farmers = { culture = desertman religion = atheist size = 6875 }
 }
 
-74 = { # urban | NCR | 1000000
-    craftsmen = { culture = californian religion = protestant size = 20000 }
-    artisans = { culture = californian religion = protestant size = 250000 }
-    aristocrats = { culture = californian religion = protestant size = 5000 }
-    bureaucrats = { culture = californian religion = protestant size = 10000 }
-    officers = { culture = californian religion = protestant size = 1000 }
-    soldiers = { culture = californian religion = protestant size = 10000 }
-    clergymen = { culture = californian religion = protestant size = 20000 }
-    farmers = { culture = californian religion = protestant size = 684000 }
+74 = { # urban | NCR | 450000
+    craftsmen = { culture = californian religion = protestant size = 8000 }
+    artisans = { culture = californian religion = protestant size = 150000 }
+    aristocrats = { culture = californian religion = protestant size = 2000 }
+    bureaucrats = { culture = californian religion = protestant size = 4000 }
+    officers = { culture = californian religion = protestant size = 400 }
+    soldiers = { culture = californian religion = protestant size = 4000 }
+    clergymen = { culture = californian religion = protestant size = 8000 }
+    farmers = { culture = californian religion = protestant size = 273600 }
 }
 
 75 = { # rural | unowned | 50000
@@ -1122,14 +821,7 @@
     farmers = { culture = desertman religion = atheist size = 6875 }
 }
 
-80 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+80 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1179,14 +871,7 @@
     farmers = { culture = desertman religion = atheist size = 6875 }
 }
 
-85 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+85 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1196,14 +881,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-86 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+86 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1233,14 +911,7 @@
     farmers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-89 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    labourers = { culture = californian religion = protestant size = 2285 }
+89 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1280,25 +951,25 @@
     labourers = { culture = desertman religion = atheist size = 6875 }
 }
 
-93 = { # urban | NCR | 980000
-    artisans = { culture = californian religion = protestant size = 250000 }
-    aristocrats = { culture = californian religion = protestant size = 5000 }
-    bureaucrats = { culture = californian religion = protestant size = 10000 }
-    officers = { culture = californian religion = protestant size = 1000 }
-    soldiers = { culture = californian religion = protestant size = 10000 }
-    clergymen = { culture = californian religion = protestant size = 20000 }
-    farmers = { culture = californian religion = protestant size = 684000 }
+93 = { # urban | NCR | 442000
+    artisans = { culture = californian religion = protestant size = 150000 }
+    aristocrats = { culture = californian religion = protestant size = 2000 }
+    bureaucrats = { culture = californian religion = protestant size = 4000 }
+    officers = { culture = californian religion = protestant size = 400 }
+    soldiers = { culture = californian religion = protestant size = 4000 }
+    clergymen = { culture = californian religion = protestant size = 8000 }
+    farmers = { culture = californian religion = protestant size = 273600 }
 }
 
-94 = { # urban | NCR | 1000000
-    craftsmen = { culture = californian religion = protestant size = 20000 }
-    artisans = { culture = californian religion = protestant size = 250000 }
-    aristocrats = { culture = californian religion = protestant size = 5000 }
-    bureaucrats = { culture = californian religion = protestant size = 10000 }
-    officers = { culture = californian religion = protestant size = 1000 }
-    soldiers = { culture = californian religion = protestant size = 10000 }
-    clergymen = { culture = californian religion = protestant size = 20000 }
-    farmers = { culture = californian religion = protestant size = 684000 }
+94 = { # urban | NCR | 450000
+    craftsmen = { culture = californian religion = protestant size = 8000 }
+    artisans = { culture = californian religion = protestant size = 150000 }
+    aristocrats = { culture = californian religion = protestant size = 2000 }
+    bureaucrats = { culture = californian religion = protestant size = 4000 }
+    officers = { culture = californian religion = protestant size = 400 }
+    soldiers = { culture = californian religion = protestant size = 4000 }
+    clergymen = { culture = californian religion = protestant size = 8000 }
+    farmers = { culture = californian religion = protestant size = 273600 }
 }
 
 96 = { # rural | unowned | 50000
@@ -1341,14 +1012,7 @@
     farmers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-100 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+100 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1388,14 +1052,7 @@
     farmers = { culture = desertman religion = atheist size = 6875 }
 }
 
-104 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+104 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1405,14 +1062,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-105 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+105 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1452,14 +1102,7 @@
     farmers = { culture = west_mexican religion = catholic size = 45700 }
 }
 
-109 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+109 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1469,14 +1112,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-110 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+110 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1506,14 +1142,7 @@
     farmers = { culture = desertman religion = atheist size = 6875 }
 }
 
-113 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+113 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1523,14 +1152,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-114 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+114 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1550,14 +1172,7 @@
     labourers = { culture = mojave_tribal religion = atheist size = 6875 }
 }
 
-116 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+116 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1607,14 +1222,7 @@
     farmers = { culture = west_mexican religion = catholic size = 45700 }
 }
 
-121 = { # rural | NCR | 50000
-    artisans = { culture = californian religion = protestant size = 50 }
-    aristocrats = { culture = californian religion = protestant size = 25 }
-    bureaucrats = { culture = californian religion = protestant size = 13 }
-    officers = { culture = californian religion = protestant size = 2 }
-    soldiers = { culture = californian religion = protestant size = 100 }
-    clergymen = { culture = californian religion = protestant size = 25 }
-    farmers = { culture = californian religion = protestant size = 2285 }
+121 = { # rural | NCR | 47500
     artisans = { culture = west_coast_tribal religion = animist size = 950 }
     aristocrats = { culture = west_coast_tribal religion = animist size = 475 }
     bureaucrats = { culture = west_coast_tribal religion = animist size = 237 }
@@ -1714,26 +1322,26 @@
     farmers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-131 = { # urban | NCR | 980000
-    artisans = { culture = mojave_tribal religion = atheist size = 250000 }
-    aristocrats = { culture = mojave_tribal religion = atheist size = 5000 }
-    bureaucrats = { culture = mojave_tribal religion = atheist size = 10000 }
-    officers = { culture = californian religion = protestant size = 1000 }
-    soldiers = { culture = californian religion = protestant size = 10000 }
-    clergymen = { culture = mojave_tribal religion = atheist size = 20000 }
-    farmers = { culture = mojave_tribal religion = atheist size = 634000 }
-    farmers = { culture = californian religion = protestant size = 50000 }
+131 = { # urban | NCR | 442000
+    artisans = { culture = mojave_tribal religion = atheist size = 150000 }
+    aristocrats = { culture = mojave_tribal religion = atheist size = 2000 }
+    bureaucrats = { culture = mojave_tribal religion = atheist size = 4000 }
+    officers = { culture = californian religion = protestant size = 400 }
+    soldiers = { culture = californian religion = protestant size = 4000 }
+    clergymen = { culture = mojave_tribal religion = atheist size = 8000 }
+    farmers = { culture = mojave_tribal religion = atheist size = 253600 }
+    farmers = { culture = californian religion = protestant size = 20000 }
 }
 
-132 = { # urban | NVG | 1000000
-    craftsmen = { culture = mojave_tribal religion = atheist size = 20000 }
-    artisans = { culture = mojave_tribal religion = atheist size = 250000 }
-    aristocrats = { culture = mojave_tribal religion = atheist size = 5000 }
-    bureaucrats = { culture = mojave_tribal religion = atheist size = 10000 }
-    officers = { culture = mojave_tribal religion = atheist size = 1000 }
-    soldiers = { culture = mojave_tribal religion = atheist size = 10000 }
-    clergymen = { culture = mojave_tribal religion = atheist size = 20000 }
-    farmers = { culture = mojave_tribal religion = atheist size = 684000 }
+132 = { # urban | NVG | 450000
+    craftsmen = { culture = mojave_tribal religion = atheist size = 8000 }
+    artisans = { culture = mojave_tribal religion = atheist size = 150000 }
+    aristocrats = { culture = mojave_tribal religion = atheist size = 2000 }
+    bureaucrats = { culture = mojave_tribal religion = atheist size = 4000 }
+    officers = { culture = mojave_tribal religion = atheist size = 400 }
+    soldiers = { culture = mojave_tribal religion = atheist size = 4000 }
+    clergymen = { culture = mojave_tribal religion = atheist size = 8000 }
+    farmers = { culture = mojave_tribal religion = atheist size = 273600 }
 }
 
 133 = { # tribal | A80 | 10000
@@ -1806,15 +1414,15 @@
     labourers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-140 = { # urban | NVG | 1000000
-    craftsmen = { culture = vegas_cosmopolitan religion = atheist size = 20000 }
-    artisans = { culture = vegas_cosmopolitan religion = atheist size = 250000 }
-    aristocrats = { culture = vegas_cosmopolitan religion = atheist size = 5000 }
-    bureaucrats = { culture = vegas_cosmopolitan religion = atheist size = 10000 }
-    officers = { culture = vegas_cosmopolitan religion = atheist size = 1000 }
-    soldiers = { culture = vegas_cosmopolitan religion = atheist size = 10000 }
-    clergymen = { culture = vegas_cosmopolitan religion = atheist size = 20000 }
-    labourers = { culture = vegas_cosmopolitan religion = atheist size = 684000 }
+140 = { # urban | NVG | 450000
+    craftsmen = { culture = vegas_cosmopolitan religion = atheist size = 8000 }
+    artisans = { culture = vegas_cosmopolitan religion = atheist size = 150000 }
+    aristocrats = { culture = vegas_cosmopolitan religion = atheist size = 2000 }
+    bureaucrats = { culture = vegas_cosmopolitan religion = atheist size = 4000 }
+    officers = { culture = vegas_cosmopolitan religion = atheist size = 400 }
+    soldiers = { culture = vegas_cosmopolitan religion = atheist size = 4000 }
+    clergymen = { culture = vegas_cosmopolitan religion = atheist size = 8000 }
+    labourers = { culture = vegas_cosmopolitan religion = atheist size = 273600 }
 }
 
 141 = { # rural | unowned | 50000
@@ -1897,15 +1505,15 @@
     farmers = { culture = brotherhood religion = atheist size = 9580 }
 }
 
-149 = { # urban | NVG | 1000000
-    craftsmen = { culture = mojave_tribal religion = atheist size = 20000 }
-    artisans = { culture = mojave_tribal religion = atheist size = 250000 }
-    aristocrats = { culture = mojave_tribal religion = atheist size = 5000 }
-    bureaucrats = { culture = mojave_tribal religion = atheist size = 10000 }
-    officers = { culture = mojave_tribal religion = atheist size = 1000 }
-    soldiers = { culture = mojave_tribal religion = atheist size = 10000 }
-    clergymen = { culture = mojave_tribal religion = atheist size = 20000 }
-    farmers = { culture = mojave_tribal religion = atheist size = 684000 }
+149 = { # urban | NVG | 450000
+    craftsmen = { culture = mojave_tribal religion = atheist size = 8000 }
+    artisans = { culture = mojave_tribal religion = atheist size = 150000 }
+    aristocrats = { culture = mojave_tribal religion = atheist size = 2000 }
+    bureaucrats = { culture = mojave_tribal religion = atheist size = 4000 }
+    officers = { culture = mojave_tribal religion = atheist size = 400 }
+    soldiers = { culture = mojave_tribal religion = atheist size = 4000 }
+    clergymen = { culture = mojave_tribal religion = atheist size = 8000 }
+    farmers = { culture = mojave_tribal religion = atheist size = 273600 }
 }
 
 150 = { # tribal | KHA | 10000
@@ -2584,17 +2192,17 @@
     farmers = { culture = canaanite religion = mormon size = 45700 }
 }
 
-209 = { # urban | LEG | 990000
-    artisans = { culture = southwesterner religion = protestant size = 250000 }
-    aristocrats = { culture = southwesterner religion = protestant size = 5000 }
-    bureaucrats = { culture = southwesterner religion = protestant size = 10000 }
-    officers = { culture = southwesterner religion = protestant size = 1000 }
-    soldiers = { culture = southwesterner religion = protestant size = 10000 }
-    clergymen = { culture = southwesterner religion = protestant size = 20000 }
-    farmers = { culture = southwesterner religion = protestant size = 664000 }
-    slaves = { culture = southwestern_tribal religion = animist size = 10000 }
-    slaves = { culture = legionary religion = cult_of_mars size = 10000 }
-    soldiers = { culture = legionary religion = cult_of_mars size = 10000 }
+209 = { # urban | LEG | 446000
+    artisans = { culture = southwesterner religion = protestant size = 150000 }
+    aristocrats = { culture = southwesterner religion = protestant size = 2000 }
+    bureaucrats = { culture = southwesterner religion = protestant size = 4000 }
+    officers = { culture = southwesterner religion = protestant size = 400 }
+    soldiers = { culture = southwesterner religion = protestant size = 4000 }
+    clergymen = { culture = southwesterner religion = protestant size = 8000 }
+    farmers = { culture = southwesterner religion = protestant size = 265600 }
+    slaves = { culture = southwestern_tribal religion = animist size = 4000 }
+    slaves = { culture = legionary religion = cult_of_mars size = 4000 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 4000 }
 }
 
 210 = { # rural | LEG | 40000
@@ -2922,17 +2530,17 @@
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
-233 = { # urban | LEG | 990000
-    artisans = { culture = southwesterner religion = protestant size = 250000 }
-    aristocrats = { culture = southwesterner religion = protestant size = 5000 }
-    bureaucrats = { culture = southwesterner religion = protestant size = 10000 }
-    officers = { culture = southwesterner religion = protestant size = 1000 }
-    soldiers = { culture = southwesterner religion = protestant size = 10000 }
-    clergymen = { culture = southwesterner religion = protestant size = 20000 }
-    farmers = { culture = southwesterner religion = protestant size = 664000 }
-    slaves = { culture = southwestern_tribal religion = animist size = 10000 }
-    slaves = { culture = legionary religion = cult_of_mars size = 10000 }
-    soldiers = { culture = legionary religion = cult_of_mars size = 10000 }
+233 = { # urban | LEG | 446000
+    artisans = { culture = southwesterner religion = protestant size = 150000 }
+    aristocrats = { culture = southwesterner religion = protestant size = 2000 }
+    bureaucrats = { culture = southwesterner religion = protestant size = 4000 }
+    officers = { culture = southwesterner religion = protestant size = 400 }
+    soldiers = { culture = southwesterner religion = protestant size = 4000 }
+    clergymen = { culture = southwesterner religion = protestant size = 8000 }
+    farmers = { culture = southwesterner religion = protestant size = 265600 }
+    slaves = { culture = southwestern_tribal religion = animist size = 4000 }
+    slaves = { culture = legionary religion = cult_of_mars size = 4000 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 4000 }
 }
 
 234 = { # rural | LEG | 40000
@@ -3986,17 +3594,17 @@
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
-300 = { # urban | LEG | 990000
-    artisans = { culture = southwesterner religion = protestant size = 250000 }
-    aristocrats = { culture = southwesterner religion = protestant size = 5000 }
-    bureaucrats = { culture = southwesterner religion = protestant size = 10000 }
-    officers = { culture = southwesterner religion = protestant size = 1000 }
-    soldiers = { culture = southwesterner religion = protestant size = 10000 }
-    clergymen = { culture = southwesterner religion = protestant size = 20000 }
-    farmers = { culture = southwesterner religion = protestant size = 664000 }
-    slaves = { culture = southwestern_tribal religion = animist size = 10000 }
-    slaves = { culture = legionary religion = cult_of_mars size = 10000 }
-    soldiers = { culture = legionary religion = cult_of_mars size = 10000 }
+300 = { # urban | LEG | 446000
+    artisans = { culture = southwesterner religion = protestant size = 150000 }
+    aristocrats = { culture = southwesterner religion = protestant size = 2000 }
+    bureaucrats = { culture = southwesterner religion = protestant size = 4000 }
+    officers = { culture = southwesterner religion = protestant size = 400 }
+    soldiers = { culture = southwesterner religion = protestant size = 4000 }
+    clergymen = { culture = southwesterner religion = protestant size = 8000 }
+    farmers = { culture = southwesterner religion = protestant size = 265600 }
+    slaves = { culture = southwestern_tribal religion = animist size = 4000 }
+    slaves = { culture = legionary religion = cult_of_mars size = 4000 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 4000 }
 }
 
 301 = { # rural | LEG | 40000
@@ -4404,15 +4012,15 @@
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
-327 = { # urban | DNV | 1000000
-    craftsmen = { culture = coloradan religion = protestant size = 20000 }
-    artisans = { culture = coloradan religion = protestant size = 250000 }
-    aristocrats = { culture = coloradan religion = protestant size = 5000 }
-    bureaucrats = { culture = coloradan religion = protestant size = 10000 }
-    officers = { culture = coloradan religion = protestant size = 1000 }
-    soldiers = { culture = coloradan religion = protestant size = 10000 }
-    clergymen = { culture = coloradan religion = protestant size = 20000 }
-    farmers = { culture = coloradan religion = protestant size = 684000 }
+327 = { # urban | DNV | 450000
+    craftsmen = { culture = coloradan religion = protestant size = 8000 }
+    artisans = { culture = coloradan religion = protestant size = 150000 }
+    aristocrats = { culture = coloradan religion = protestant size = 2000 }
+    bureaucrats = { culture = coloradan religion = protestant size = 4000 }
+    officers = { culture = coloradan religion = protestant size = 400 }
+    soldiers = { culture = coloradan religion = protestant size = 4000 }
+    clergymen = { culture = coloradan religion = protestant size = 8000 }
+    farmers = { culture = coloradan religion = protestant size = 273600 }
 }
 
 328 = { # rural | DNV | 50000

@@ -1,3 +1,4 @@
+# Country type: futuristic
 capital = 7
 primary_culture = french
 culture = french_canadian

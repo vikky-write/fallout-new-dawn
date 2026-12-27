@@ -1,3 +1,4 @@
+# Country type: proto-industrial
 capital = 62
 primary_culture = californian
 religion = protestant

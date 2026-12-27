@@ -1,3 +1,4 @@
+# Country type: futuristic
 capital = 38
 primary_culture = brotherhood
 religion = atheist

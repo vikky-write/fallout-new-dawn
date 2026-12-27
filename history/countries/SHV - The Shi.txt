@@ -1,3 +1,4 @@
+# Country type: proto-industrial
 capital = 25
 primary_culture = shi_culture
 religion = atheist

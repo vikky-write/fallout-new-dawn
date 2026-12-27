@@ -1,3 +1,4 @@
+# Country type: ordinary
 capital = 195
 primary_culture = canaanite
 religion = mormon
