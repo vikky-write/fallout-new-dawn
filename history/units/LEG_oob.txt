@@ -1,0 +1,276 @@
+leader = {
+	name = "Legate Lanius"
+	date = 1836.1.1
+	type = land
+	personality = merciless
+	background = school_of_firepower
+}
+
+leader = {
+	name = "Vulpes Inculta"
+	date = 1836.1.1
+	type = land
+	personality = daring
+	background = mobile_raider
+}
+
+leader = {
+	name = "Aurelius of Phoenix"
+	date = 1836.1.1
+	type = land
+	personality = coolminded
+	background = war_college
+}
+
+leader = {
+	name = "Dead Sea"
+	date = 1836.1.1
+	type = land
+	personality = coolminded
+	background = expert_raider
+}
+
+army = {
+	name = "LEG Army 1"
+	location = 233
+	regiment = {
+		name = "LEG Irregulars 1"
+		type = infantry
+		home = 233
+	}
+	regiment = {
+		name = "LEG Irregulars 2"
+		type = infantry
+		home = 233
+	}
+	regiment = {
+		name = "LEG Irregulars 3"
+		type = infantry
+		home = 233
+	}
+	regiment = {
+		name = "LEG Irregulars 4"
+		type = infantry
+		home = 233
+	}
+	regiment = {
+		name = "LEG Irregulars 5"
+		type = infantry
+		home = 232
+	}
+	regiment = {
+		name = "LEG Irregulars 6"
+		type = infantry
+		home = 234
+	}
+	regiment = {
+		name = "LEG Irregulars 7"
+		type = infantry
+		home = 231
+	}
+	regiment = {
+		name = "LEG Irregulars 8"
+		type = infantry
+		home = 235
+	}
+	regiment = {
+		name = "LEG Irregulars 9"
+		type = infantry
+		home = 230
+	}
+	regiment = {
+		name = "LEG Irregulars 10"
+		type = infantry
+		home = 236
+	}
+}
+
+army = {
+	name = "LEG Army 2"
+	location = 300
+	regiment = {
+		name = "LEG Irregulars 11"
+		type = infantry
+		home = 300
+	}
+	regiment = {
+		name = "LEG Irregulars 12"
+		type = infantry
+		home = 300
+	}
+	regiment = {
+		name = "LEG Irregulars 13"
+		type = infantry
+		home = 300
+	}
+	regiment = {
+		name = "LEG Irregulars 14"
+		type = infantry
+		home = 300
+	}
+	regiment = {
+		name = "LEG Irregulars 15"
+		type = infantry
+		home = 299
+	}
+	regiment = {
+		name = "LEG Irregulars 16"
+		type = infantry
+		home = 301
+	}
+	regiment = {
+		name = "LEG Irregulars 17"
+		type = infantry
+		home = 298
+	}
+	regiment = {
+		name = "LEG Irregulars 18"
+		type = infantry
+		home = 302
+	}
+	regiment = {
+		name = "LEG Irregulars 19"
+		type = infantry
+		home = 297
+	}
+	regiment = {
+		name = "LEG Irregulars 20"
+		type = infantry
+		home = 303
+	}
+}
+
+army = {
+	name = "LEG Army 3"
+	location = 209
+	regiment = {
+		name = "LEG Irregulars 21"
+		type = infantry
+		home = 209
+	}
+	regiment = {
+		name = "LEG Irregulars 22"
+		type = infantry
+		home = 209
+	}
+	regiment = {
+		name = "LEG Irregulars 23"
+		type = infantry
+		home = 209
+	}
+	regiment = {
+		name = "LEG Irregulars 24"
+		type = infantry
+		home = 209
+	}
+	regiment = {
+		name = "LEG Irregulars 25"
+		type = infantry
+		home = 210
+	}
+	regiment = {
+		name = "LEG Irregulars 26"
+		type = infantry
+		home = 207
+	}
+	regiment = {
+		name = "LEG Irregulars 27"
+		type = infantry
+		home = 211
+	}
+	regiment = {
+		name = "LEG Irregulars 28"
+		type = infantry
+		home = 206
+	}
+	regiment = {
+		name = "LEG Irregulars 29"
+		type = infantry
+		home = 205
+	}
+	regiment = {
+		name = "LEG Irregulars 30"
+		type = infantry
+		home = 213
+	}
+}
+
+army = {
+	name = "LEG Army 4"
+	location = 182
+	regiment = {
+		name = "LEG Irregulars 31"
+		type = infantry
+		home = 182
+	}
+	regiment = {
+		name = "LEG Irregulars 32"
+		type = infantry
+		home = 182
+	}
+	regiment = {
+		name = "LEG Irregulars 33"
+		type = infantry
+		home = 182
+	}
+	regiment = {
+		name = "LEG Irregulars 34"
+		type = infantry
+		home = 184
+	}
+	regiment = {
+		name = "LEG Irregulars 35"
+		type = infantry
+		home = 179
+	}
+	regiment = {
+		name = "LEG Irregulars 36"
+		type = infantry
+		home = 178
+	}
+	regiment = {
+		name = "LEG Irregulars 37"
+		type = infantry
+		home = 187
+	}
+	regiment = {
+		name = "LEG Irregulars 38"
+		type = infantry
+		home = 190
+	}
+	regiment = {
+		name = "LEG Irregulars 39"
+		type = infantry
+		home = 192
+	}
+	regiment = {
+		name = "LEG Irregulars 40"
+		type = infantry
+		home = 193
+	}
+}
+
+army = {
+	name = "LEG Army 5"
+	location = 180
+	regiment = {
+		name = "LEG Troopers 1"
+		type = irregular
+		home = 180
+	}
+	regiment = {
+		name = "LEG Troopers 2"
+		type = irregular
+		home = 170
+	}
+	regiment = {
+		name = "LEG Troopers 3"
+		type = irregular
+		home = 168
+	}
+	regiment = {
+		name = "LEG Rangers 1"
+		type = guard
+		home = 167
+	}
+}

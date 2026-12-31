@@ -789,6 +789,28 @@ grain_farm = {
 	farm = yes
 }
 
+energy_cell_recovery = {
+    template = RGO_template_labourers
+    output_goods = energy_cells
+    value = 1
+    mine = yes
+}
+
+# Dormant until a province is assigned uranium.
+uranium_mine = {
+    template = RGO_template_labourers
+    output_goods = uranium
+    value = 1
+    mine = yes
+}
+
+scrap_salvage = {
+    template = RGO_template_labourers
+    output_goods = scrap
+    value = 1.8
+    mine = yes
+}
+
 iron_mine = {
 	template = RGO_template_labourers
 	output_goods = iron

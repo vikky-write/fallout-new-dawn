@@ -1,0 +1,24 @@
+army = {
+	name = "NCA Army 1"
+	location = 195
+	regiment = {
+		name = "NCA Troopers 1"
+		type = irregular
+		home = 195
+	}
+	regiment = {
+		name = "NCA Troopers 2"
+		type = irregular
+		home = 196
+	}
+	regiment = {
+		name = "NCA Troopers 3"
+		type = irregular
+		home = 208
+	}
+	regiment = {
+		name = "NCA Troopers 4"
+		type = irregular
+		home = 214
+	}
+}

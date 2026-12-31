@@ -1,0 +1,69 @@
+army = {
+	name = "DNV Army 1"
+	location = 327
+	regiment = {
+		name = "DNV Troopers 1"
+		type = irregular
+		home = 327
+	}
+	regiment = {
+		name = "DNV Troopers 2"
+		type = irregular
+		home = 327
+	}
+	regiment = {
+		name = "DNV Rangers 1"
+		type = guard
+		home = 328
+	}
+	regiment = {
+		name = "DNV Irregulars 1"
+		type = infantry
+		home = 325
+	}
+	regiment = {
+		name = "DNV Irregulars 2"
+		type = infantry
+		home = 324
+	}
+	regiment = {
+		name = "DNV Irregulars 3"
+		type = infantry
+		home = 330
+	}
+	regiment = {
+		name = "DNV Irregulars 4"
+		type = infantry
+		home = 331
+	}
+	regiment = {
+		name = "DNV Irregulars 5"
+		type = infantry
+		home = 332
+	}
+	regiment = {
+		name = "DNV Irregulars 6"
+		type = infantry
+		home = 321
+	}
+	regiment = {
+		name = "DNV Irregulars 7"
+		type = infantry
+		home = 333
+	}
+	regiment = {
+		name = "DNV Irregulars 8"
+		type = infantry
+		home = 320
+	}
+	regiment = {
+		name = "DNV Irregulars 9"
+		type = infantry
+		home = 335
+	}
+	regiment = {
+		name = "DNV Irregulars 10"
+		type = infantry
+		home = 336
+	}
+}

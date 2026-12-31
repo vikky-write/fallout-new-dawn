@@ -7,8 +7,8 @@ merge_max_size = 10000
 strata = middle
 rebel =
 {
-	infantry = 0.5
 	irregular = 0.5
+	infantry = 0.5
 }
 
 

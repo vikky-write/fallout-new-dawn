@@ -567,7 +567,7 @@ guiTypes = {
 		guiButtonType = {
 			name = "unit_folder_2"
 			position = { x=74 y =31}
-			quadTextureSprite ="GFX_unit_folder_army_2_cavalry"
+			quadTextureSprite ="GFX_unit_folder_fallout_motorized_infantry"
 		}
 		guiButtonType = {
 			name = "unit_folder_3"
@@ -587,17 +587,17 @@ guiTypes = {
 		guiButtonType = {
 			name = "unit_folder_14"
 			position = { x= 206 y =31}
-			quadTextureSprite ="GFX_unit_folder_army_6_dragoon"
+			quadTextureSprite ="GFX_unit_folder_fallout_power_armor"
 		}
 		guiButtonType = {
 			name = "unit_folder_13"
 			position = { x= 239 y =31}
-			quadTextureSprite ="GFX_unit_folder_army_7_cuirassier"
+			quadTextureSprite ="GFX_unit_folder_fallout_motorized_raider"
 		}
 		guiButtonType = {
 			name = "unit_folder_15"
 			position = { x= 272 y =31}
-			quadTextureSprite ="GFX_unit_folder_army_8_hussar"
+			quadTextureSprite ="GFX_unit_folder_fallout_securitron"
 		}
 		guiButtonType = {
 			name = "unit_folder_20"
@@ -606,11 +606,17 @@ guiTypes = {
 		}
 		guiButtonType = {
 			name = "unit_folder_19"
-			position = { x= 338 y =31}
-			quadTextureSprite ="GFX_unit_folder_army_10_plane"
+			position = { x= 371 y =31}
+			quadTextureSprite ="GFX_unit_folder_fallout_vertibird"
 		}
 		
-		# navy.
+		guiButtonType = {
+            name = "unit_folder_22"
+            position = { x= 338 y =31}
+            quadTextureSprite = "GFX_unit_folder_fallout_super_mutant"
+        }
+
+        # navy.
 		
 		guiButtonType = {
 			name = "unit_folder_6"

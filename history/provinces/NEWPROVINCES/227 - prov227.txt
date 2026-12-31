@@ -4,7 +4,7 @@ owner = LEG
 controller = LEG
 add_core = LEG
 
-trade_goods = cattle
+trade_goods = scrap
 terrain = steppe
 life_rating = 20
 

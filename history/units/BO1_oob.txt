@@ -1,0 +1,47 @@
+leader = {
+	name = "Elder Elijah"
+	date = 1836.1.1
+	type = land
+	personality = audacious
+	background = innovative_tactician
+}
+
+army = {
+	name = "BO1 Army 1"
+	location = 38
+	regiment = {
+		name = "BO1 Power Armor 1"
+		type = power_armor
+		home = 38
+	}
+	regiment = {
+		name = "BO1 Power Armor 2"
+		type = power_armor
+		home = 38
+	}
+}
+
+army = {
+	name = "BO1 Army 2"
+	location = 143
+	regiment = {
+		name = "BO1 Power Armor 3"
+		type = power_armor
+		home = 143
+	}
+	regiment = {
+		name = "BO1 Power Armor 4"
+		type = power_armor
+		home = 143
+	}
+	regiment = {
+		name = "BO1 Power Armor 5"
+		type = power_armor
+		home = 143
+	}
+	regiment = {
+		name = "BO1 Power Armor 6"
+		type = power_armor
+		home = 148
+	}
+}

@@ -5,6 +5,6 @@ controller = NCR
 add_core = NCR
 
 trade_goods = fruit
-terrain = farmlands
+terrain = hills
 life_rating = 35
 

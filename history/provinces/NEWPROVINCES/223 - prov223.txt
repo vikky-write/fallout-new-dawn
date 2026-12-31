@@ -4,7 +4,7 @@ owner = NCA
 controller = NCA
 add_core = NCA
 
-trade_goods = grain
+trade_goods = scrap
 terrain = plains
 life_rating = 30
 

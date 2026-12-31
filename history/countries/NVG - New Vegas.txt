@@ -1,3 +1,4 @@
+# Country type: futuristic
 capital = 140
 primary_culture = vegas_cosmopolitan
 religion = atheist
@@ -42,7 +43,7 @@ clipper_design = 1
 steamers = 1
 naval_design_bureaus = 1
 alphabetic_flag_signaling = 1
-the_command_principle = 1
+
 private_banks = 1
 no_standard = 1
 early_classical_theory_and_critique = 1
@@ -65,6 +66,12 @@ market_structure = 1
 romanticism = 1
 practical_steam_engine = 1
 mechanical_production = 1
+
+the_command_principle = 1
+naval_professionalism = 1
+naval_decision_making = 1
+naval_risk_management = 1
+naval_nco_training = 1
 
 # Inventions
 #corvettes = yes
@@ -93,7 +100,7 @@ govt_flag = {
 
 schools = culture_tech_school
 
-oob = "FRA_oob.txt"
+oob = "NVG_oob.txt"
 
 1850.1.1 = {
  decision = support_french_foreign_legion

@@ -138,7 +138,7 @@ war = {
 	max_war_exhaustion = 100			#base max at war.
 	supply_consumption = -0.5
 	#war_exhaustion = 0.1
-	badboy = -0.033
+	badboy = 0.01			#make it only if you're aggressor at some point. Og was: -0.033
 }
 
 peace = {
@@ -194,7 +194,7 @@ civ_nation = {
 }
 
 unciv_nation = {
-	mobilisation_size = -0.1
+	# Use the national value mobilization rate without the uncivilized penalty.
 	diplomatic_points_modifier = -0.25
 	cb_generation_speed_modifier = 0.8
 }

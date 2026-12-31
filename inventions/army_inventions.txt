@@ -5,28 +5,28 @@ post_napoleonic_army_doctrine = {
 		base = 2
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			defence = 1
 		}
 		guard = {
 			defence = 1
 		}
+		super_mutant = {
+			defence = 1
+		}
 		engineer = {
 			defence = 1
 		}
-		cuirassier = {
+		motorized_raider = {
 			defence = 1
 		}
-		dragoon = {
+		power_armor = {
 			defence = 1
 		}
-		hussar = {
+		securitron = {
 			defence = 1
 		}
-		cavalry = {
-			defence = 1
-		}
-		irregular = {
+		infantry = {
 			defence = 1
 		}
 	}
@@ -46,10 +46,13 @@ field_fortifications = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			defence = 1
 		}
 		guard = {
+			defence = 1
+		}
+		super_mutant = {
 			defence = 1
 		}
 		engineer = {
@@ -58,16 +61,7 @@ field_fortifications = {
 		artillery = {
 			defence = 1
 		}
-		dragoon = {
-			defence = 1
-		}
-		hussar = {
-			defence = 1
-		}
-		cavalry = {
-			defence = 1
-		}
-		irregular = {
+		infantry = {
 			defence = 1
 		}
 	}
@@ -107,12 +101,6 @@ signal_detachments = {
 		engineer = {
 			siege = 1			
 		}
-		dragoon = {
-			reconnaissance = 1
-		}
-		hussar = {
-			reconnaissance = 1
-		}
 	}
 }
 flexible_firepower = {
@@ -129,10 +117,13 @@ flexible_firepower = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			defence = 1
 		}
 		guard = {
+			defence = 1
+		}
+		super_mutant = {
 			defence = 1
 		}
 		engineer = {
@@ -141,16 +132,7 @@ flexible_firepower = {
 		artillery = {
 			defence = 1
 		}
-		dragoon = {
-			defence = 1
-		}
-		hussar = {
-			defence = 1
-		}
-		cavalry = {
-			defence = 0.5
-		}
-		irregular = {
+		infantry = {
 			defence = 0.5
 		}
 		army_base = {
@@ -172,10 +154,13 @@ synchronized_heavy_support = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			defence = 1
 		}
 		guard = {
+			defence = 1
+		}
+		super_mutant = {
 			defence = 1
 		}
 		engineer = {
@@ -184,16 +169,7 @@ synchronized_heavy_support = {
 		artillery = {
 			defence = 1
 		}
-		dragoon = {
-			defence = 1
-		}
-		hussar = {
-			defence = 1
-		}
-		cavalry = {
-			defence = 0.5
-		}
-		irregular = {
+		infantry = {
 			defence = 0.5
 		}
 		army_base = {
@@ -233,10 +209,13 @@ trench_systems = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			defence = 1
 		}
 		guard = {
+			defence = 1
+		}
+		super_mutant = {
 			defence = 1
 		}
 		engineer = {
@@ -245,19 +224,16 @@ trench_systems = {
 		artillery = {
 			defence = 1
 		}
-		dragoon = {
-			defence = 1
-		}
-		hussar = {
-			defence = 1
-		}
-		cuirassier = {
+		motorized_raider = {
 			defence = 0.5
 		}
-		cavalry = {
+		power_armor = {
 			defence = 0.5
 		}
-		irregular = {
+		securitron = {
+			defence = 0.5
+		}
+		infantry = {
 			defence = 0.5
 		}
 		army_base = {
@@ -310,10 +286,13 @@ elastic_defense_system = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			defence = 1
 		}
 		guard = {
+			defence = 1
+		}
+		super_mutant = {
 			defence = 1
 		}
 		engineer = {
@@ -322,19 +301,16 @@ elastic_defense_system = {
 		artillery = {
 			defence = 1
 		}
-		dragoon = {
-			defence = 1
-		}
-		hussar = {
-			defence = 1
-		}
-		cuirassier = {
+		motorized_raider = {
 			defence = 0.5
 		}
-		cavalry = {
+		power_armor = {
 			defence = 0.5
 		}
-		irregular = {
+		securitron = {
+			defence = 0.5
+		}
+		infantry = {
 			defence = 0.5
 		}
 		army_base = {
@@ -357,25 +333,19 @@ flexible_counterattacks = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 1
 		}
 		guard = {
 			attack = 1
 		}
+		super_mutant = {
+			attack = 1
+		}
 		engineer = {
 			attack = 1
 		}
-		dragoon = {
-			attack = 1
-		}
-		hussar = {
-			attack = 1
-		}
-		cavalry = {
-			attack = 0.5
-		}
-		irregular = {
+		infantry = {
 			attack = 0.5
 		}
 		army_base = {
@@ -406,30 +376,31 @@ low_echelon_fire_support = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 1
 		}
 		guard = {
 			attack = 1
 		}
+		super_mutant = {
+			attack = 1
+		}
 		engineer = {
 			attack = 1
 		}
-		cuirassier = {
+		motorized_raider = {
 			attack = 1
 			defence = 1
 		}
-		dragoon = {
+		power_armor = {
 			attack = 1
-		}
-		hussar = {
-			attack = 1
-		}
-		cavalry = {
-			attack = 0.5
 			defence = 1
 		}
-		irregular = {
+		securitron = {
+			attack = 1
+			defence = 1
+		}
+		infantry = {
 			attack = 0.5
 			defence = 1
 		}
@@ -448,10 +419,13 @@ stormtrooper_training = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 1
 		}
 		guard = {
+			attack = 1
+		}
+		super_mutant = {
 			attack = 1
 		}
 		engineer = {
@@ -484,6 +458,7 @@ tank_experiments = {
 	}
 	effect = {
 		activate_unit = tank
+		activate_unit = motorized_infantry
 		activate_building = barrel_factory 
 	}
 }
@@ -512,6 +487,12 @@ tank_exploits = {
 			supply_consumption = 1
 			siege = 1				
 		}	
+		motorized_infantry = {
+			attack = 2
+			defence = 4
+			supply_consumption = 1
+			siege = 1
+		}
 	}
 }
 #modern_army_doctrine
@@ -529,11 +510,15 @@ firepower_vs_mobility = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 1
 			defence = 1
 		}
 		guard = {
+			attack = 1
+			defence = 1
+		}
+		super_mutant = {
 			attack = 1
 			defence = 1
 		}
@@ -546,16 +531,20 @@ firepower_vs_mobility = {
 			attack = 1
 			defence = 1
 		}
+		motorized_infantry = {
+			attack = 1
+			defence = 1
+		}
 		artillery = {
 			defence = 2
 		}
-		cuirassier = {
+		motorized_raider = {
 			defence = 1
 		}
-		dragoon = {
+		power_armor = {
 			defence = 1
 		}
-		hussar = {
+		securitron = {
 			defence = 1
 		}
 		army_base = {
@@ -597,11 +586,15 @@ human_wave_vs_spearhead = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 1
 			defence = 1
 		}
 		guard = {
+			attack = 1
+			defence = 1
+		}
+		super_mutant = {
 			attack = 1
 			defence = 1
 		}
@@ -615,19 +608,22 @@ human_wave_vs_spearhead = {
 			siege = 1	
 			maximum_speed = 1
 		}
-		cuirassier = {
+		motorized_infantry = {
+			attack = 1
+			defence = 1
+			siege = 1
+			maximum_speed = 1
+		}
+		motorized_raider = {
 			defence = 1
 		}
-		dragoon = {
+		power_armor = {
 			defence = 1
 		}
-		hussar = {
+		securitron = {
 			defence = 1
 		}
-		cavalry = {
-			defence = 2
-		}
-		irregular = {
+		infantry = {
 			defence = 2
 		}
 		army_base = {
@@ -651,23 +647,11 @@ flintlock_rifle_armament = {
 		}
 	}
 	effect = {
-		infantry = {
-			attack = 1
-			supply_consumption = 0.10
-		}
-		dragoon = {
-			attack = 1
-			supply_consumption = 0.10
-		}
-		hussar = {
-			attack = 1
-			supply_consumption = 0.10
-		}
-		cavalry = {
-			attack = 0.5
-			supply_consumption = 0.10
-		}
 		irregular = {
+			attack = 1
+			supply_consumption = 0.10
+		}
+		infantry = {
 			attack = 0.5
 			supply_consumption = 0.10
 		}
@@ -686,7 +670,7 @@ muzzle_loaded_rifle_armament = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 1
 			supply_consumption = 0.10
 		}
@@ -694,15 +678,7 @@ muzzle_loaded_rifle_armament = {
 			attack = 1
 			supply_consumption = 0.10
 		}
-		dragoon = {
-			attack = 1
-			supply_consumption = 0.10
-		}
-		cavalry = {
-			attack = 0.5
-			supply_consumption = 0.10
-		}
-		irregular = {
+		infantry = {
 			attack = 0.5
 			supply_consumption = 0.10
 		}
@@ -721,7 +697,7 @@ breech_loaded_rifle_armament = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 1
 			supply_consumption = 0.20
 		}
@@ -729,23 +705,15 @@ breech_loaded_rifle_armament = {
 			attack = 1
 			supply_consumption = 0.20
 		}
+		super_mutant = {
+			attack = 1
+			supply_consumption = 0.20
+		}
 		engineer = {
 			attack = 1
 			supply_consumption = 0.20
 		}
-		dragoon = {
-			attack = 1
-			supply_consumption = 0.20
-		}
-		hussar = {
-			attack = 1
-			supply_consumption = 0.20
-		}
-		cavalry = {
-			attack = 0.5
-			supply_consumption = 0.20
-		}
-		irregular = {
+		infantry = {
 			attack = 0.5
 			supply_consumption = 0.20
 		}
@@ -764,7 +732,7 @@ machine_gun_armament = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			defence = 4
 			supply_consumption = 0.20
 		}
@@ -772,27 +740,27 @@ machine_gun_armament = {
 			defence = 4
 			supply_consumption = 0.20
 		}
+		super_mutant = {
+			defence = 4
+			supply_consumption = 0.20
+		}
 		engineer = {
 			defence = 4
 			supply_consumption = 0.20
 		}
-		cuirassier = {
+		motorized_raider = {
 			defence = 1
 			supply_consumption = 0.20
 		}
-		dragoon = {
-			defence = 2
-			supply_consumption = 0.20
-		}
-		hussar = {
-			defence = 3
-			supply_consumption = 0.20
-		}
-		cavalry = {
+		power_armor = {
 			defence = 1
 			supply_consumption = 0.20
 		}
-		irregular = {
+		securitron = {
+			defence = 1
+			supply_consumption = 0.20
+		}
+		infantry = {
 			defence = 1
 			supply_consumption = 0.20
 		}
@@ -847,7 +815,7 @@ bolt_action_rifle_armament = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 4
 			supply_consumption = 0.20
 		}
@@ -855,27 +823,27 @@ bolt_action_rifle_armament = {
 			attack = 4
 			supply_consumption = 0.20
 		}
+		super_mutant = {
+			attack = 4
+			supply_consumption = 0.20
+		}
 		engineer = {
 			attack = 1
 			supply_consumption = 0.20
 		}
-		cuirassier = {
+		motorized_raider = {
 			attack = 1
 			supply_consumption = 0.20
 		}
-		dragoon = {
+		power_armor = {
 			attack = 1
 			supply_consumption = 0.20
 		}
-		hussar = {
+		securitron = {
 			attack = 1
 			supply_consumption = 0.20
 		}
-		cavalry = {
-			attack = 0.5
-			supply_consumption = 0.20
-		}
-		irregular = {
+		infantry = {
 			attack = 0.5
 			supply_consumption = 0.20
 		}
@@ -896,7 +864,7 @@ interwar_infantry = {
 		}
 	}
 	effect = {
-		infantry = {
+		irregular = {
 			attack = 4
 			defence = 2
 			supply_consumption = 0.20
@@ -906,12 +874,17 @@ interwar_infantry = {
 			defence = 2
 			supply_consumption = 0.20
 		}
+		super_mutant = {
+			attack = 4
+			defence = 2
+			supply_consumption = 0.20
+		}
 		engineer = {
 			attack = 2
 			defence = 2
 			supply_consumption = 0.20
 		}
-		irregular = {
+		infantry = {
 			attack = 1
 			defence = 2
 			supply_consumption = 0.20
@@ -932,26 +905,20 @@ interwar_cavalry = {
 		}
 	}
 	effect = {
-		cuirassier = {
+		motorized_raider = {
 			attack = 2
 			defence = 2
 			reconnaissance = 2
 			supply_consumption = 0.20
 		}
-		dragoon = {
+		power_armor = {
 			attack = 2
 			defence = 2
-			reconnaissance = 1
+			reconnaissance = 2
 			supply_consumption = 0.20
 		}
-		hussar = {
+		securitron = {
 			attack = 2
-			defence = 2
-			reconnaissance = 1
-			supply_consumption = 0.20
-		}
-		cavalry = {
-			attack = 1
 			defence = 2
 			reconnaissance = 2
 			supply_consumption = 0.20
@@ -999,6 +966,11 @@ tankette = {
 			defence = 1
 			supply_consumption = 0.5
 		}
+		motorized_infantry = {
+			attack = 2
+			defence = 1
+			supply_consumption = 0.5
+		}
 	}
 }
 light_tank = {
@@ -1016,6 +988,11 @@ light_tank = {
 	}
 	effect = {
 		tank = {
+			attack = 2
+			defence = 1
+			supply_consumption = 0.5
+		}
+		motorized_infantry = {
 			attack = 2
 			defence = 1
 			supply_consumption = 0.5
@@ -1041,6 +1018,10 @@ armoured_cars = {
 	}
 	effect = {
 		tank = {
+			maximum_speed = 1
+			supply_consumption = 0.5
+		}
+		motorized_infantry = {
 			maximum_speed = 1
 			supply_consumption = 0.5
 		}
@@ -1154,45 +1135,6 @@ heavy_artillery = {
 	}
 }
 #military_staff_system
-cuirassier_activation = {
-	limit = { military_staff_system = 1 }
-	chance = {
-		base = 2
-		modifier = {
-			factor = -2
-			not = { civilized = yes }
-		}
-	}
-	effect = {
-		activate_unit = cuirassier
-	}
-}
-dragoon_activation = {
-	limit = { military_staff_system = 1 }
-	chance = {
-		base = 2
-		modifier = {
-			factor = -2
-			not = { civilized = yes }
-		}
-	}
-	effect = {
-		activate_unit = dragoon
-	}
-}
-hussar_activation = {
-	limit = { military_staff_system = 1 }
-	chance = {
-		base = 2
-		modifier = {
-			factor = -2
-			not = { civilized = yes }
-		}
-	}
-	effect = {
-		activate_unit = hussar 
-	}
-}	
 	
 #military_plans
 telegraph_coordination = {
@@ -1697,6 +1639,8 @@ army_academic_training = {
 	}
 }
 
+
+
 field_training = {
 	limit = { army_professionalism = 1 }
 	chance = {
@@ -1831,16 +1775,13 @@ army_alternative_plans = {
 		army_base = {
 			maximum_speed = 1
 		}
-		cuirassier = {
+		motorized_raider = {
 			maximum_speed = 1
 		}
-		dragoon = {
+		power_armor = {
 			maximum_speed = 1
 		}
-		hussar = {
-			maximum_speed = 1
-		}
-		cavalry = {
+		securitron = {
 			maximum_speed = 1
 		}
 	}

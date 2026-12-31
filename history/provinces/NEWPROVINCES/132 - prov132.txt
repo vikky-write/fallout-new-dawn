@@ -4,7 +4,7 @@ owner = NVG
 controller = NVG
 add_core = NVG
 
-trade_goods = fruit
+trade_goods = scrap
 terrain = urban
 life_rating = 30
 
