@@ -1,3 +1,4 @@
+# Country type: proto-industrial
 capital = 25
 primary_culture = shi_culture
 religion = atheist
@@ -93,7 +94,7 @@ govt_flag = {
 
 schools = culture_tech_school
 
-oob = "FRA_oob.txt"
+oob = "SHV_oob.txt"
 
 1850.1.1 = {
  decision = support_french_foreign_legion

@@ -1,0 +1,203 @@
+leader = {
+	name = "Chief Hanlon"
+	date = 1836.1.1
+	type = land
+	personality = aggressive
+	background = school_of_defense
+}
+
+leader = {
+	name = "Lee Oliver"
+	date = 1836.1.1
+	type = land
+	personality = balanced_p
+	background = expert_raider
+}
+
+leader = {
+	name = "James Hsu"
+	date = 1836.1.1
+	type = land
+	personality = calm
+	background = uncommonly_young
+}
+
+army = {
+	name = "NCR Army 1"
+	location = 131
+	regiment = {
+		name = "NCR Troopers 1"
+		type = irregular
+		home = 131
+	}
+	regiment = {
+		name = "NCR Troopers 2"
+		type = irregular
+		home = 131
+	}
+	regiment = {
+		name = "NCR Troopers 3"
+		type = irregular
+		home = 130
+	}
+	regiment = {
+		name = "NCR Troopers 4"
+		type = irregular
+		home = 129
+	}
+	regiment = {
+		name = "NCR Troopers 5"
+		type = irregular
+		home = 124
+	}
+}
+
+army = {
+	name = "NCR Army 2"
+	location = 175
+	regiment = {
+		name = "NCR Troopers 6"
+		type = irregular
+		home = 175
+	}
+	regiment = {
+		name = "NCR Troopers 7"
+		type = irregular
+		home = 160
+	}
+	regiment = {
+		name = "NCR Troopers 8"
+		type = irregular
+		home = 156
+	}
+	regiment = {
+		name = "NCR Troopers 9"
+		type = irregular
+		home = 155
+	}
+	regiment = {
+		name = "NCR Troopers 10"
+		type = irregular
+		home = 152
+	}
+}
+
+army = {
+	name = "NCR Army 3"
+	location = 62
+	regiment = {
+		name = "NCR Troopers 11"
+		type = irregular
+		home = 62
+	}
+	regiment = {
+		name = "NCR Troopers 12"
+		type = irregular
+		home = 62
+	}
+	regiment = {
+		name = "NCR Troopers 13"
+		type = irregular
+		home = 61
+	}
+	regiment = {
+		name = "NCR Troopers 14"
+		type = irregular
+		home = 63
+	}
+	regiment = {
+		name = "NCR Troopers 15"
+		type = irregular
+		home = 59
+	}
+}
+
+army = {
+	name = "NCR Army 4"
+	location = 127
+	regiment = {
+		name = "NCR Irregulars 1"
+		type = infantry
+		home = 127
+	}
+	regiment = {
+		name = "NCR Irregulars 2"
+		type = infantry
+		home = 121
+	}
+	regiment = {
+		name = "NCR Irregulars 3"
+		type = infantry
+		home = 118
+	}
+	regiment = {
+		name = "NCR Irregulars 4"
+		type = infantry
+		home = 116
+	}
+	regiment = {
+		name = "NCR Irregulars 5"
+		type = infantry
+		home = 139
+	}
+}
+
+army = {
+	name = "NCR Army 5"
+	location = 68
+	regiment = {
+		name = "NCR Irregulars 6"
+		type = infantry
+		home = 68
+	}
+	regiment = {
+		name = "NCR Irregulars 7"
+		type = infantry
+		home = 68
+	}
+	regiment = {
+		name = "NCR Irregulars 8"
+		type = infantry
+		home = 69
+	}
+	regiment = {
+		name = "NCR Irregulars 9"
+		type = infantry
+		home = 66
+	}
+	regiment = {
+		name = "NCR Irregulars 10"
+		type = infantry
+		home = 65
+	}
+}
+
+army = {
+	name = "NCR Army 6"
+	location = 153
+	regiment = {
+		name = "NCR Rangers 1"
+		type = guard
+		home = 153
+	}
+	regiment = {
+		name = "NCR Rangers 2"
+		type = guard
+		home = 145
+	}
+	regiment = {
+		name = "NCR Rangers 3"
+		type = guard
+		home = 114
+	}
+	regiment = {
+		name = "NCR Rangers 4"
+		type = guard
+		home = 113
+	}
+	regiment = {
+		name = "NCR Rangers 5"
+		type = guard
+		home = 110
+	}
+}

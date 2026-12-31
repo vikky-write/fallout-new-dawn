@@ -1956,6 +1956,7 @@ naval_decision_making = {
 	}
 }
 naval_risk_management = {
+	activate_unit = power_armor
 	area = naval_leadership
 	year = 1870
 	cost = 14400
@@ -2039,6 +2040,7 @@ naval_risk_management = {
 	}
 }
 naval_nco_training = {
+	activate_unit = securitron
 	area = naval_leadership
 	year = 1900
 	cost = 18000

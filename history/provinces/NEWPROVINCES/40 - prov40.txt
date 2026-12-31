@@ -4,7 +4,7 @@ owner = NCR
 controller = NCR
 add_core = NCR
 
-trade_goods = cotton
+trade_goods = grain
 terrain = farmlands
-life_rating = 30
+life_rating = 35
 

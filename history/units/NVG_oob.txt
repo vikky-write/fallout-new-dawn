@@ -1,0 +1,34 @@
+army = {
+	name = "NVG Army 1"
+	location = 140
+	regiment = {
+		name = "NVG Securitrons 1"
+		type = securitron
+		home = 140
+	}
+	regiment = {
+		name = "NVG Securitrons 2"
+		type = securitron
+		home = 140
+	}
+	regiment = {
+		name = "NVG Securitrons 3"
+		type = securitron
+		home = 135
+	}
+}
+
+army = {
+	name = "NVG Army 2"
+	location = 132
+	regiment = {
+		name = "NVG Irregulars 1"
+		type = infantry
+		home = 132
+	}
+	regiment = {
+		name = "NVG Irregulars 2"
+		type = infantry
+		home = 132
+	}
+}

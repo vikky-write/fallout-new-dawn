@@ -624,4 +624,9 @@ background = {
 	incompetent = {
 		reliability = -0.03
 	}
+	mobile_raider = {
+		attack = 1
+		defence = -2
+		speed = 0.30
+	}
 }
