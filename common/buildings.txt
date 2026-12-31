@@ -654,13 +654,13 @@ fort = {
 
 naval_base = {    
 	type = naval_base
-	cost = 15000
+	cost = 150000
 	goods_cost =
 	{
-		timber = 50
-		lumber = 50
-		cement = 100
-		steel = 100
+		timber = 500
+		lumber = 500
+		cement = 1000
+		steel = 1000
 		machine_parts = 1
 	}
 	time = 1080
@@ -679,11 +679,12 @@ naval_base = {
        
 railroad = {   
 	type = infrastructure
+	cost = 15000
 	goods_cost =
 	{
-		timber = 100
-		cement = 100
-		steel = 100
+		timber = 1000
+		cement = 1000
+		steel = 1000
 	}
 	time = 720
 	visibility = yes
@@ -691,8 +692,8 @@ railroad = {
 	max_level = 6
 	province = yes
 	
-	infrastructure = 0.16
-	movement_cost = -0.05
+	infrastructure = 0.20
+	movement_cost = -0.1
 	
 	pop_build_factory = yes
 	spawn_railway_track = yes

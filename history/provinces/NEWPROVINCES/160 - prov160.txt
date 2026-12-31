@@ -2,7 +2,6 @@
 
 owner = NCR
 controller = NCR
-add_core = NCR
 
 trade_goods = grain
 terrain = plains

@@ -2,9 +2,8 @@
 
 owner = NCR
 controller = NCR
-add_core = NCR
 
-trade_goods = wool
+trade_goods = scrap
 terrain = hills
 life_rating = 20
 

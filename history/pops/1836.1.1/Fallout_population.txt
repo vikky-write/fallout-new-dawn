@@ -226,7 +226,7 @@
     officers = { culture = shi_culture religion = atheist size = 240 }
     soldiers = { culture = shi_culture religion = atheist size = 2400 }
     clergymen = { culture = shi_culture religion = atheist size = 4800 }
-    farmers = { culture = shi_culture religion = atheist size = 164160 }
+    labourers = { culture = shi_culture religion = atheist size = 164160 }
     craftsmen = { culture = californian religion = protestant size = 3200 }
     artisans = { culture = californian religion = protestant size = 40000 }
     aristocrats = { culture = californian religion = protestant size = 800 }
@@ -234,7 +234,7 @@
     officers = { culture = californian religion = protestant size = 160 }
     soldiers = { culture = californian religion = protestant size = 1600 }
     clergymen = { culture = californian religion = protestant size = 3200 }
-    farmers = { culture = californian religion = protestant size = 109440 }
+    labourers = { culture = californian religion = protestant size = 109440 }
 }
 
 23 = { # rural | ENC | 50000
@@ -615,7 +615,7 @@
     officers = { culture = west_coast_tribal religion = animist size = 48 }
     soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
     clergymen = { culture = west_coast_tribal religion = animist size = 475 }
-    farmers = { culture = west_coast_tribal religion = animist size = 43415 }
+    labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
 60 = { # rural | unowned | 50000
@@ -717,7 +717,7 @@
     officers = { culture = west_coast_tribal religion = animist size = 48 }
     soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
     clergymen = { culture = west_coast_tribal religion = animist size = 475 }
-    farmers = { culture = west_coast_tribal religion = animist size = 43415 }
+    labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
 70 = { # rural | unowned | 50000
@@ -878,7 +878,7 @@
     officers = { culture = west_coast_tribal religion = animist size = 48 }
     soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
     clergymen = { culture = west_coast_tribal religion = animist size = 475 }
-    farmers = { culture = west_coast_tribal religion = animist size = 43415 }
+    labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
 86 = { # rural | NCR | 47500
@@ -1049,7 +1049,7 @@
     officers = { culture = desertman religion = atheist size = 5 }
     soldiers = { culture = desertman religion = atheist size = 2000 }
     clergymen = { culture = desertman religion = atheist size = 50 }
-    farmers = { culture = desertman religion = atheist size = 6875 }
+    labourers = { culture = desertman religion = atheist size = 6875 }
 }
 
 104 = { # rural | NCR | 47500
@@ -1203,13 +1203,13 @@
 }
 
 119 = { # tribal | KHA | 10000
-    artisans = { culture = desertman religion = atheist size = 1000 }
-    aristocrats = { culture = desertman religion = atheist size = 50 }
-    bureaucrats = { culture = desertman religion = atheist size = 20 }
-    officers = { culture = desertman religion = atheist size = 5 }
-    soldiers = { culture = desertman religion = atheist size = 2000 }
-    clergymen = { culture = desertman religion = atheist size = 50 }
-    farmers = { culture = desertman religion = atheist size = 6875 }
+    artisans = { culture = desertman religion = atheist size = 2000 }
+    aristocrats = { culture = desertman religion = atheist size = 60 }
+    bureaucrats = { culture = desertman religion = atheist size = 50 }
+    officers = { culture = desertman religion = atheist size = 20 }
+    soldiers = { culture = desertman religion = atheist size = 17000 }
+    clergymen = { culture = desertman religion = atheist size = 120 }
+    farmers = { culture = desertman religion = atheist size = 56875 }
 }
 
 120 = { # rural | SHV | 50000
@@ -1229,7 +1229,7 @@
     officers = { culture = west_coast_tribal religion = animist size = 48 }
     soldiers = { culture = west_coast_tribal religion = animist size = 1900 }
     clergymen = { culture = west_coast_tribal religion = animist size = 475 }
-    farmers = { culture = west_coast_tribal religion = animist size = 43415 }
+    labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
 122 = { # rural | SHV | 50000
@@ -1341,7 +1341,7 @@
     officers = { culture = mojave_tribal religion = atheist size = 400 }
     soldiers = { culture = mojave_tribal religion = atheist size = 4000 }
     clergymen = { culture = mojave_tribal religion = atheist size = 8000 }
-    farmers = { culture = mojave_tribal religion = atheist size = 273600 }
+    labourers = { culture = mojave_tribal religion = atheist size = 273600 }
 }
 
 133 = { # tribal | A80 | 10000
@@ -1371,7 +1371,7 @@
     officers = { culture = mojave_tribal religion = atheist size = 5 }
     soldiers = { culture = mojave_tribal religion = atheist size = 2000 }
     clergymen = { culture = mojave_tribal religion = atheist size = 50 }
-    farmers = { culture = mojave_tribal religion = atheist size = 6875 }
+    labourers = { culture = mojave_tribal religion = atheist size = 6875 }
 }
 
 136 = { # rural | unowned | 50000
@@ -1502,7 +1502,7 @@
     officers = { culture = brotherhood religion = atheist size = 40 }
     soldiers = { culture = brotherhood religion = atheist size = 8000 }
     clergymen = { culture = brotherhood religion = atheist size = 200 }
-    farmers = { culture = brotherhood religion = atheist size = 9580 }
+    labourers = { culture = brotherhood religion = atheist size = 9580 }
 }
 
 149 = { # urban | NVG | 450000
@@ -1513,7 +1513,7 @@
     officers = { culture = mojave_tribal religion = atheist size = 400 }
     soldiers = { culture = mojave_tribal religion = atheist size = 4000 }
     clergymen = { culture = mojave_tribal religion = atheist size = 8000 }
-    farmers = { culture = mojave_tribal religion = atheist size = 273600 }
+    labourers = { culture = mojave_tribal religion = atheist size = 273600 }
 }
 
 150 = { # tribal | KHA | 10000
@@ -1543,7 +1543,7 @@
     officers = { culture = mojave_tribal religion = atheist size = 50 }
     soldiers = { culture = mojave_tribal religion = atheist size = 2000 }
     clergymen = { culture = mojave_tribal religion = atheist size = 500 }
-    farmers = { culture = mojave_tribal religion = atheist size = 45700 }
+    labourers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
 153 = { # rural | NCR | 50000
@@ -2401,7 +2401,7 @@
     officers = { culture = canaanite religion = mormon size = 50 }
     soldiers = { culture = canaanite religion = mormon size = 2000 }
     clergymen = { culture = canaanite religion = mormon size = 500 }
-    farmers = { culture = canaanite religion = mormon size = 45700 }
+    labourers = { culture = canaanite religion = mormon size = 45700 }
 }
 
 224 = { # rural | LEG | 40000
@@ -2411,14 +2411,14 @@
     officers = { culture = legionary religion = cult_of_mars size = 10 }
     soldiers = { culture = legionary religion = cult_of_mars size = 400 }
     clergymen = { culture = legionary religion = cult_of_mars size = 100 }
-    farmers = { culture = legionary religion = cult_of_mars size = 5140 }
+    labourers = { culture = legionary religion = cult_of_mars size = 5140 }
     artisans = { culture = southwestern_tribal religion = animist size = 800 }
     aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
     bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
     officers = { culture = southwestern_tribal religion = animist size = 40 }
     soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
     clergymen = { culture = southwestern_tribal religion = animist size = 400 }
-    farmers = { culture = southwestern_tribal religion = animist size = 20560 }
+    labourers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -2433,13 +2433,20 @@
 }
 
 226 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    labourers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    labourers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    labourers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -2450,7 +2457,7 @@
     officers = { culture = west_mexican religion = catholic size = 50 }
     soldiers = { culture = west_mexican religion = catholic size = 2000 }
     clergymen = { culture = west_mexican religion = catholic size = 500 }
-    farmers = { culture = west_mexican religion = catholic size = 25700 }
+    labourers = { culture = west_mexican religion = catholic size = 25700 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -2544,35 +2551,56 @@
 }
 
 234 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    farmers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    farmers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    farmers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
 235 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    farmers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    farmers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    farmers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
 236 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    farmers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    farmers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    farmers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -2785,24 +2813,38 @@
 }
 
 250 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    farmers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    farmers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    farmers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
 251 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    labourers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    labourers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    labourers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -2854,13 +2896,20 @@
 }
 
 255 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    labourers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    labourers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    labourers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -2883,13 +2932,20 @@
 }
 
 257 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    farmers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    farmers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    farmers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -2949,13 +3005,20 @@
 }
 
 261 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    farmers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    farmers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    farmers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -2989,13 +3052,20 @@
 }
 
 264 = { # rural | LEG | 40000
-    artisans = { culture = coloradan religion = protestant size = 1000 }
-    aristocrats = { culture = coloradan religion = protestant size = 500 }
-    bureaucrats = { culture = coloradan religion = protestant size = 250 }
-    officers = { culture = coloradan religion = protestant size = 50 }
-    soldiers = { culture = coloradan religion = protestant size = 2000 }
-    clergymen = { culture = coloradan religion = protestant size = 500 }
-    labourers = { culture = coloradan religion = protestant size = 25700 }
+    artisans = { culture = legionary religion = cult_of_mars size = 200 }
+    aristocrats = { culture = legionary religion = cult_of_mars size = 100 }
+    bureaucrats = { culture = legionary religion = cult_of_mars size = 50 }
+    officers = { culture = legionary religion = cult_of_mars size = 10 }
+    soldiers = { culture = legionary religion = cult_of_mars size = 400 }
+    clergymen = { culture = legionary religion = cult_of_mars size = 100 }
+    labourers = { culture = legionary religion = cult_of_mars size = 5140 }
+    artisans = { culture = southwestern_tribal religion = animist size = 800 }
+    aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
+    bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
+    officers = { culture = southwestern_tribal religion = animist size = 40 }
+    soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
+    clergymen = { culture = southwestern_tribal religion = animist size = 400 }
+    labourers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
@@ -3787,14 +3857,14 @@
     officers = { culture = legionary religion = cult_of_mars size = 10 }
     soldiers = { culture = legionary religion = cult_of_mars size = 400 }
     clergymen = { culture = legionary religion = cult_of_mars size = 100 }
-    farmers = { culture = legionary religion = cult_of_mars size = 5140 }
+    labourers = { culture = legionary religion = cult_of_mars size = 5140 }
     artisans = { culture = southwestern_tribal religion = animist size = 800 }
     aristocrats = { culture = southwestern_tribal religion = animist size = 400 }
     bureaucrats = { culture = southwestern_tribal religion = animist size = 200 }
     officers = { culture = southwestern_tribal religion = animist size = 40 }
     soldiers = { culture = southwestern_tribal religion = animist size = 1600 }
     clergymen = { culture = southwestern_tribal religion = animist size = 400 }
-    farmers = { culture = southwestern_tribal religion = animist size = 20560 }
+    labourers = { culture = southwestern_tribal religion = animist size = 20560 }
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 

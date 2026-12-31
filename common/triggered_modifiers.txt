@@ -2,3 +2,19 @@
 # these are checked for each countries once/month and then applied.
 #
 # Effects are fully scriptable here.
+
+army_berserkers = {
+    trigger = {
+        OR = {
+            civilized = no
+            AND = {
+                tag = LEG
+                NOT = { year = 1856 }
+            }
+        }
+        any_owned_province = { trade_goods = opium }
+    }
+    icon = 1
+
+    land_attack_modifier = 0.1
+}

@@ -1725,3 +1725,14 @@ the_talkies = {
 	}
 	core_pop_consciousness_modifier = 0.01
 }
+
+# Grant eligibility with set_country_flag = can_recruit_super_mutants.
+super_mutant_recruitment = {
+    limit = {
+        enlightenment_thought = 1
+        has_country_flag = can_recruit_super_mutants
+    }
+    news = no
+    chance = { base = 100 }
+    effect = { activate_unit = super_mutant }
+}

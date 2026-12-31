@@ -3,7 +3,7 @@ guard = {
 	
 	type = land
 	sprite = Guard
-	active = yes
+	active = no
 	unit_type = infantry
 	primary_culture = yes
 	floating_flag = no
@@ -12,7 +12,7 @@ guard = {
 	priority = 18
 	max_strength = 3
 	default_organisation = 30
-	maximum_speed = 5.00
+	maximum_speed = 7.00
 	weighted_value = 10.0
 
 

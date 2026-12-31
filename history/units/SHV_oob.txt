@@ -1,0 +1,44 @@
+army = {
+	name = "SHV Army 1"
+	location = 25
+	regiment = {
+		name = "SHV Troopers 1"
+		type = irregular
+		home = 25
+	}
+	regiment = {
+		name = "SHV Troopers 2"
+		type = irregular
+		home = 25
+	}
+	regiment = {
+		name = "SHV Irregulars 1"
+		type = infantry
+		home = 22
+	}
+	regiment = {
+		name = "SHV Irregulars 2"
+		type = infantry
+		home = 22
+	}
+	regiment = {
+		name = "SHV Irregulars 3"
+		type = infantry
+		home = 21
+	}
+	regiment = {
+		name = "SHV Irregulars 4"
+		type = infantry
+		home = 21
+	}
+	regiment = {
+		name = "SHV Irregulars 5"
+		type = infantry
+		home = 16
+	}
+	regiment = {
+		name = "SHV Irregulars 6"
+		type = infantry
+		home = 16
+	}
+}

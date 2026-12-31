@@ -3,7 +3,7 @@ owner = NCR
 controller = NCR
 add_core = NCR
 
-trade_goods = fruit
+trade_goods = scrap
 terrain = farmlands
 life_rating = 30
 

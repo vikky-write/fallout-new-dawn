@@ -4,7 +4,7 @@ owner = A80
 controller = A80
 add_core = A80
 
-trade_goods = cattle
+trade_goods = scrap
 terrain = steppe
 life_rating = 20
 

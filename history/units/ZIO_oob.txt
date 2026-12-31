@@ -1,0 +1,29 @@
+army = {
+	name = "ZIO Army 1"
+	location = 212
+	regiment = {
+		name = "ZIO Irregulars 1"
+		type = infantry
+		home = 212
+	}
+	regiment = {
+		name = "ZIO Irregulars 2"
+		type = infantry
+		home = 221
+	}
+	regiment = {
+		name = "ZIO Irregulars 3"
+		type = infantry
+		home = 200
+	}
+	regiment = {
+		name = "ZIO Irregulars 4"
+		type = infantry
+		home = 199
+	}
+	regiment = {
+		name = "ZIO Irregulars 5"
+		type = infantry
+		home = 191
+	}
+}

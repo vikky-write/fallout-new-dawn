@@ -25,12 +25,12 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 4 | 18 | Hills | 25 | Wool |
 | 5 | 16 | Urban | 35 | Fish |
 | 5 | 21 | Urban | 35 | Fish |
-| 5 | 22 | Urban | 35 | Fruit |
+| 5 | 22 | Urban | 35 | Scrap |
 | 5 | 25 | Urban | 35 | Grain |
 | 6 | 17 | Farmlands | 35 | Grain |
 | 6 | 20 | Farmlands | 35 | Grain |
 | 6 | 26 | Farmlands | 35 | Fruit |
-| 6 | 29 | Urban | 35 | Grain |
+| 6 | 29 | Urban | 35 | Cattle |
 | 7 | 24 | Farmlands | 35 | Fruit |
 | 7 | 30 | Farmlands | 35 | Grain |
 | 7 | 34 | Farmlands | 35 | Fruit |
@@ -41,7 +41,7 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 8 | 33 | Farmlands | 35 | Fruit |
 | 8 | 35 | Plains | 30 | Fish |
 | 8 | 38 | Bunker | 25 | Cattle |
-| 8 | 39 | Farmlands | 30 | Grain |
+| 8 | 39 | Hills | 30 | Grain |
 | 8 | 44 | Hills | 30 | Fish |
 | 9 | 28 | Forest | 25 | Timber |
 | 9 | 31 | Mountain | 20 | Iron |
@@ -53,13 +53,13 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 9 | 48 | Mountain | 20 | Precious Metal |
 | 10 | 42 | Hills | 25 | Precious Metal |
 | 10 | 50 | Forest | 25 | Timber |
-| 10 | 53 | Urban | 30 | Fruit |
+| 10 | 53 | Urban | 30 | Precious Metal |
 | 10 | 56 | Hills | 25 | Precious Metal |
 | 10 | 61 | Mountain | 20 | Timber |
 | 10 | 66 | Mountain | 20 | Iron |
-| 11 | 46 | Forest | 25 | Timber |
+| 11 | 46 | Mountain | 25 | Timber |
 | 11 | 60 | Mountain | 20 | Timber |
-| 11 | 70 | Hills | 25 | Cattle |
+| 11 | 70 | Mountain | 25 | Cattle |
 | 12 | 49 | Hills | 25 | Cattle |
 | 12 | 52 | Plains | 30 | Fish |
 | 12 | 55 | Farmlands | 30 | Grain |
@@ -73,10 +73,10 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 14 | 63 | Mountain | 20 | Precious Metal |
 | 14 | 68 | Urban | 30 | Cattle |
 | 14 | 71 | Woods | 25 | Timber |
-| 15 | 59 | Plains | 30 | Fish |
-| 15 | 69 | Farmlands | 35 | Fruit |
+| 15 | 59 | Plains | 30 | Scrap |
+| 15 | 69 | Farmlands | 35 | Scrap |
 | 15 | 74 | Urban | 35 | Fish |
-| 15 | 85 | Farmlands | 30 | Fruit |
+| 15 | 85 | Farmlands | 30 | Scrap |
 | 16 | 64 | Mountain | 20 | Wool |
 | 16 | 75 | Mountain | 20 | Timber |
 | 16 | 78 | Mountain | 20 | Precious Metal |
@@ -91,7 +91,7 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 17 | 84 | Steppe | 20 | Cattle |
 | 17 | 90 | Steppe | 20 | Wool |
 | 17 | 92 | Mountain | 20 | Iron |
-| 17 | 103 | Steppe | 20 | Cattle |
+| 17 | 103 | Steppe | 20 | Scrap |
 | 18 | 76 | Hills | 20 | Cattle |
 | 18 | 83 | Steppe | 20 | Wool |
 | 18 | 91 | Mountain | 20 | Precious Metal |
@@ -140,7 +140,7 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 25 | 125 | Desert | 15 | Cattle |
 | 25 | 126 | Desert | 15 | Wool |
 | 26 | 119 | Hills | 20 | Cattle |
-| 26 | 135 | Steppe | 25 | Grain |
+| 26 | 135 | Steppe | 25 | Scrap |
 | 26 | 150 | Mountain | 20 | Wool |
 | 26 | 157 | Desert | 20 | Cattle |
 | 26 | 177 | Desert | 20 | Fish |
@@ -156,9 +156,9 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 28 | 198 | Mountain | 20 | Iron |
 | 28 | 203 | Steppe | 20 | Wool |
 | 29 | 131 | Urban | 25 | Grain |
-| 29 | 132 | Urban | 30 | Fruit |
-| 29 | 140 | Urban | 30 | Cattle |
-| 29 | 149 | Urban | 25 | Grain |
+| 29 | 132 | Urban | 30 | Scrap |
+| 29 | 140 | Urban | 30 | Precious Metal |
+| 29 | 149 | Urban | 25 | Scrap |
 | 30 | 134 | Coastal Desert | 20 | Fish |
 | 30 | 146 | Mountain | 20 | Wool |
 | 30 | 162 | Coastal Desert | 20 | Fish |
@@ -169,11 +169,11 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 31 | 185 | Coastal Desert | 20 | Fish |
 | 31 | 189 | Coastal Desert | 20 | Cattle |
 | 32 | 145 | Desert | 15 | Cattle |
-| 32 | 152 | Hills | 20 | Wool |
+| 32 | 152 | Hills | 20 | Scrap |
 | 32 | 153 | Desert | 20 | Fish |
 | 32 | 156 | Desert | 15 | Cattle |
 | 32 | 160 | Plains | 25 | Grain |
-| 32 | 175 | Desert | 20 | Wool |
+| 32 | 175 | Bunker | 20 | Precious Metal |
 | 33 | 147 | Farmlands | 30 | Cotton |
 | 33 | 151 | Farmlands | 25 | Grain |
 | 33 | 154 | Desert | 20 | Cattle |
@@ -190,9 +190,9 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 35 | 168 | Desert | 15 | Cattle |
 | 35 | 179 | Plains | 25 | Grain |
 | 35 | 180 | Hills | 20 | Wool |
-| 35 | 182 | Bunker | 25 | Iron |
+| 35 | 182 | Desert | 25 | Iron |
 | 35 | 184 | Desert | 20 | Cattle |
-| 35 | 187 | Mountain | 20 | Precious Metal |
+| 35 | 187 | Mountain | 20 | Scrap |
 | 35 | 192 | Desert | 20 | Cattle |
 | 35 | 194 | Steppe | 20 | Wool |
 | 35 | 201 | Plains | 25 | Grain |
@@ -201,8 +201,8 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 36 | 190 | Steppe | 20 | Cattle |
 | 36 | 206 | Hills | 20 | Wool |
 | 36 | 213 | Plains | 25 | Grain |
-| 36 | 227 | Steppe | 20 | Cattle |
-| 36 | 232 | Mountain | 20 | Precious Metal |
+| 36 | 227 | Steppe | 20 | Scrap |
+| 36 | 232 | Mountain | 20 | Scrap |
 | 36 | 238 | Steppe | 20 | Cattle |
 | 36 | 243 | Hills | 20 | Wool |
 | 36 | 248 | Plains | 25 | Grain |
@@ -216,19 +216,19 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 38 | 197 | Steppe | 20 | Cattle |
 | 38 | 209 | Urban | 30 | Grain |
 | 38 | 210 | Farmlands | 30 | Fruit |
-| 38 | 224 | Farmlands | 30 | Cotton |
+| 38 | 224 | Farmlands | 30 | Scrap |
 | 39 | 195 | Farmlands | 30 | Grain |
 | 39 | 196 | Steppe | 20 | Cattle |
 | 39 | 208 | Farmlands | 30 | Fruit |
 | 39 | 214 | Desert | 15 | Sulphur |
-| 39 | 223 | Plains | 30 | Grain |
+| 39 | 223 | Plains | 30 | Scrap |
 | 39 | 225 | Hills | 25 | Wool |
 | 40 | 202 | Coastal Desert | 20 | Fish |
 | 40 | 217 | Hills | 20 | Cattle |
 | 40 | 219 | Coastal Desert | 20 | Fish |
 | 40 | 229 | Plains | 25 | Fruit |
 | 40 | 242 | Coastal Desert | 25 | Fish |
-| 41 | 211 | Hills | 20 | Precious Metal |
+| 41 | 211 | Hills | 20 | Scrap |
 | 41 | 215 | Desert | 20 | Cattle |
 | 41 | 220 | Forest | 25 | Timber |
 | 41 | 222 | Mountain | 20 | Timber |
@@ -252,13 +252,6 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 43 | 257 | Steppe | 20 | Wool |
 | 43 | 261 | Plains | 25 | Cattle |
 | 43 | 264 | Forest | 25 | Timber |
-| 43 | 316 | Mountain | 20 | Timber |
-| 43 | 320 | Hills | 25 | Coal |
-| 43 | 321 | Plains | 30 | Cattle |
-| 43 | 325 | Plains | 25 | Grain |
-| 43 | 327 | Urban | 30 | Grain |
-| 43 | 333 | Plains | 25 | Cattle |
-| 43 | 335 | Farmlands | 30 | Grain |
 | 44 | 239 | Steppe | 20 | Cattle |
 | 44 | 240 | Farmlands | 30 | Cotton |
 | 44 | 249 | Forest | 25 | Timber |
@@ -321,7 +314,7 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 49 | 300 | Urban | 30 | Fruit |
 | 49 | 305 | Woods | 25 | Timber |
 | 49 | 309 | Plains | 30 | Grain |
-| 49 | 311 | Farmlands | 25 | Cotton |
+| 49 | 311 | Farmlands | 25 | Scrap |
 | 49 | 318 | Steppe | 20 | Cattle |
 | 50 | 312 | Mountain | 20 | Timber |
 | 50 | 313 | Hills | 25 | Cattle |
@@ -348,3 +341,10 @@ Life ratings range from 15 (almost uninhabitable) through 20 (harsh), 25 (middli
 | 52 | 338 | Steppe | 25 | Wool |
 | 52 | 341 | Plains | 25 | Cattle |
 | 52 | 342 | Plains | 30 | Grain |
+| 53 | 316 | Mountain | 20 | Timber |
+| 53 | 320 | Hills | 25 | Coal |
+| 53 | 321 | Plains | 30 | Cattle |
+| 53 | 325 | Plains | 25 | Grain |
+| 53 | 327 | Urban | 30 | Grain |
+| 53 | 333 | Plains | 25 | Cattle |
+| 53 | 335 | Farmlands | 30 | Grain |

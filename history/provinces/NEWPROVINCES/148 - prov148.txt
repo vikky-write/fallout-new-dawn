@@ -1,10 +1,9 @@
 #Made with Vic2 Map Maker Tool by Dotdot :) 
 
-owner = BO1
-controller = BO1
+owner = NCR
+controller = NCR
 add_core = BO1
 
-trade_goods = cattle
-terrain = bunker
+trade_goods = energy_cells
+terrain = hills
 life_rating = 25
-

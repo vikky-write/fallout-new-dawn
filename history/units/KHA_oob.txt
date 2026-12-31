@@ -1,0 +1,34 @@
+army = {
+	name = "KHA Army 1"
+	location = 119
+	regiment = {
+		name = "KHA Irregulars 1"
+		type = infantry
+		home = 119
+	}
+	regiment = {
+		name = "KHA Irregulars 2"
+		type = infantry
+		home = 119
+	}
+	regiment = {
+		name = "KHA Irregulars 3"
+		type = infantry
+		home = 125
+	}
+	regiment = {
+		name = "KHA Irregulars 4"
+		type = infantry
+		home = 126
+	}
+	regiment = {
+		name = "KHA Irregulars 5"
+		type = infantry
+		home = 150
+	}
+	regiment = {
+		name = "KHA Irregulars 6"
+		type = infantry
+		home = 157
+	}
+}

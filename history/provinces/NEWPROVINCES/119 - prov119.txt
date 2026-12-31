@@ -4,7 +4,7 @@ owner = KHA
 controller = KHA
 add_core = KHA
 
-trade_goods = cattle
+trade_goods = opium
 terrain = hills
 life_rating = 20
 

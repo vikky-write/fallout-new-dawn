@@ -26,7 +26,7 @@ BP_TOOL_BORDER_2;Border type 2;;Grenztyp 2;;;;;;;;;;x;;
 BP_TOOL_BORDER_3;Border type 3;;Grenztyp 3;;;;;;;;;;x;;
 BP_TOOL_BORDER_4;Border type 4;;Grenztyp 4;;;;;;;;;;x;;
 BP_TOOL_BORDER_5;Border type 5;;Grenztyp 5;;;;;;;;;;x;;
-BP_TOOL_ICON_AIRPLANE;Airplane icon;;Flugzeug-Symbol;;;;;;;;;;x;;
+BP_TOOL_ICON_AIRPLANE;Vertibird icon;;Flugzeug-Symbol;;;;;;;;;;x;;
 BP_TOOL_ICON_TANK;Tank icon;;Panzer-Symbol;;;;;;;;;;x;;
 BP_TOOL_ICON_BOMB_1;Small bomb icon;;Kleine Bombe-Symbol;;;;;;;;;;x;;
 BP_TOOL_ICON_BOMB_2;Large bomb icon;;Groﬂe Bombe-Symbol;;;;;;;;;;x;;

@@ -1,0 +1,44 @@
+army = {
+	name = "WLG Army 1"
+	location = 161
+	regiment = {
+		name = "WLG Irregulars 1"
+		type = infantry
+		home = 161
+	}
+	regiment = {
+		name = "WLG Irregulars 2"
+		type = infantry
+		home = 161
+	}
+	regiment = {
+		name = "WLG Irregulars 3"
+		type = infantry
+		home = 164
+	}
+	regiment = {
+		name = "WLG Irregulars 4"
+		type = infantry
+		home = 164
+	}
+	regiment = {
+		name = "WLG Irregulars 5"
+		type = infantry
+		home = 181
+	}
+	regiment = {
+		name = "WLG Irregulars 6"
+		type = infantry
+		home = 181
+	}
+	regiment = {
+		name = "WLG Irregulars 7"
+		type = infantry
+		home = 188
+	}
+	regiment = {
+		name = "WLG Irregulars 8"
+		type = infantry
+		home = 188
+	}
+}

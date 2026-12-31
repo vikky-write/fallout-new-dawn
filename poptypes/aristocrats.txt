@@ -5,14 +5,11 @@ state_capital_only = yes
 
 rebel =
 {
-	cavalry = 0.1
+	motorized_raider = 0.4
 	artillery = 0
-	cuirassier = 0.1
-	dragoon = 0.1
 	guard = 0.6
-	hussar = 0.1
-	infantry = 0
 	irregular = 0
+	infantry = 0
 }
 
 everyday_needs = {
@@ -44,6 +41,7 @@ luxury_needs = {
 	ammunition = 1 
 	small_arms = 1 
 	clipper_convoy = 2
+	scrap = 2
 	steamer_convoy = 2
 }
 

@@ -1,0 +1,21 @@
+scrap;Scrap;;;;;;;;;;;;;x
+scrap_RGO_SIZE;Scrap yard size;;;;;;;;;;;;;x
+scrap_salvage;Scrap yard;;;;;;;;;;;;;x
+super_mutant_recruitment;Super Mutant Recruitment;;;;;;;;;;;;;x
+super_mutant_recruitment_desc;Recruit Super Mutants into the army.;;;;;;;;;;;;;x
+motorized_raider;Motorized Raider;;;;;;;;;;;;;x
+motorized_raider_short;MR;;;;;;;;;;;;;x
+power_armor;Power Armor;;;;;;;;;;;;;x
+power_armor_short;PA;;;;;;;;;;;;;x
+securitron;Securitron;;;;;;;;;;;;;x
+securitron_short;Sec;;;;;;;;;;;;;x
+super_mutant;Super Mutant;;;;;;;;;;;;;x
+super_mutant_short;SM;;;;;;;;;;;;;x
+motorized_infantry;Motorized Infantry;;;;;;;;;;;;;x
+motorized_infantry_short;MI;;;;;;;;;;;;;x
+energy_cells;Energy Cells;;;;;;;;;;;;;x
+energy_cells_RGO_SIZE;Energy cell recovery site size;;;;;;;;;;;;;x
+energy_cell_recovery;Energy cell recovery site;;;;;;;;;;;;;x
+uranium;Uranium;;;;;;;;;;;;;x
+uranium_RGO_SIZE;Uranium mine size;;;;;;;;;;;;;x
+uranium_mine;Uranium mine;;;;;;;;;;;;;x

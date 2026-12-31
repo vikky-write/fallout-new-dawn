@@ -4,7 +4,7 @@ owner = LEG
 controller = LEG
 add_core = LEG
 
-trade_goods = precious_metal
+trade_goods = scrap
 terrain = mountain
 life_rating = 20
 

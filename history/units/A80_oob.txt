@@ -1,0 +1,54 @@
+army = {
+	name = "A80 Army 1"
+	location = 103
+	regiment = {
+		name = "A80 Motorized Raiders 1"
+		type = motorized_raider
+		home = 103
+	}
+	regiment = {
+		name = "A80 Motorized Raiders 2"
+		type = motorized_raider
+		home = 112
+	}
+	regiment = {
+		name = "A80 Motorized Raiders 3"
+		type = motorized_raider
+		home = 92
+	}
+	regiment = {
+		name = "A80 Motorized Raiders 4"
+		type = motorized_raider
+		home = 90
+	}
+	regiment = {
+		name = "A80 Motorized Raiders 5"
+		type = motorized_raider
+		home = 117
+	}
+	regiment = {
+		name = "A80 Motorized Raiders 6"
+		type = motorized_raider
+		home = 84
+	}
+	regiment = {
+		name = "A80 Irregulars 1"
+		type = infantry
+		home = 82
+	}
+	regiment = {
+		name = "A80 Irregulars 2"
+		type = infantry
+		home = 79
+	}
+	regiment = {
+		name = "A80 Irregulars 3"
+		type = infantry
+		home = 77
+	}
+	regiment = {
+		name = "A80 Irregulars 4"
+		type = infantry
+		home = 73
+	}
+}
