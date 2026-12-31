@@ -1,4 +1,4 @@
-name = "Fallout New Dawn 0.2"
+name = "Fallout New Dawn 0.3"
 path = "mod/fallout-new-dawn"
 user_dir = "fallout"
 replace_path = "history/provinces"
