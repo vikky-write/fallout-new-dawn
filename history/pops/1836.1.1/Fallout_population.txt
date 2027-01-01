@@ -10,7 +10,7 @@
     farmers = { culture = american religion = atheist size = 45700 }
 }
 
-3 = { # rural | ENC | 50000
+3 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -20,7 +20,7 @@
     labourers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-4 = { # rural | ENC | 50000
+4 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -30,7 +30,7 @@
     farmers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-5 = { # rural | ENC | 50000
+5 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -50,7 +50,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-7 = { # rural | ENC | 50000
+7 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -70,7 +70,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-9 = { # rural | ENC | 50000
+9 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -80,7 +80,7 @@
     labourers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-10 = { # rural | ENC | 50000
+10 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -90,7 +90,7 @@
     labourers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-11 = { # rural | ENC | 50000
+11 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -100,7 +100,7 @@
     farmers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-12 = { # rural | ENC | 50000
+12 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -120,7 +120,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-14 = { # rural | ENC | 50000
+14 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -130,7 +130,7 @@
     labourers = { culture = north_west_tribal religion = animist size = 45700 }
 }
 
-15 = { # rural | ENC | 50000
+15 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -179,7 +179,7 @@
     farmers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-19 = { # rural | ENC | 50000
+19 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -237,7 +237,7 @@
     labourers = { culture = californian religion = protestant size = 109440 }
 }
 
-23 = { # rural | ENC | 50000
+23 = { # rural | unowned | 50000
     artisans = { culture = north_west_tribal religion = animist size = 1000 }
     aristocrats = { culture = north_west_tribal religion = animist size = 500 }
     bureaucrats = { culture = north_west_tribal religion = animist size = 250 }
@@ -1092,7 +1092,7 @@
     farmers = { culture = desertman religion = animist size = 45700 }
 }
 
-108 = { # rural | SHV | 50000
+108 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1212,7 +1212,7 @@
     farmers = { culture = desertman religion = atheist size = 56875 }
 }
 
-120 = { # rural | SHV | 50000
+120 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1232,7 +1232,7 @@
     labourers = { culture = west_coast_tribal religion = animist size = 43415 }
 }
 
-122 = { # rural | SHV | 50000
+122 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1242,7 +1242,7 @@
     farmers = { culture = west_mexican religion = catholic size = 45700 }
 }
 
-123 = { # rural | SHV | 50000
+123 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1354,7 +1354,7 @@
     farmers = { culture = desertman religion = atheist size = 6875 }
 }
 
-134 = { # rural | WLG | 50000
+134 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1384,7 +1384,7 @@
     farmers = { culture = desertman religion = animist size = 45700 }
 }
 
-137 = { # rural | SHV | 50000
+137 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1455,7 +1455,7 @@
     labourers = { culture = brotherhood religion = atheist size = 9580 }
 }
 
-144 = { # rural | NCA | 50000
+144 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1475,7 +1475,7 @@
     farmers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-146 = { # rural | WLG | 50000
+146 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1637,7 +1637,7 @@
     farmers = { culture = white_legs religion = animist size = 6875 }
 }
 
-162 = { # rural | WLG | 50000
+162 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1668,7 +1668,7 @@
     labourers = { culture = white_legs religion = animist size = 6875 }
 }
 
-165 = { # rural | WLG | 50000
+165 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1755,7 +1755,7 @@
     farmers = { culture = mojave_tribal religion = atheist size = 45700 }
 }
 
-172 = { # rural | NCA | 50000
+172 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1896,7 +1896,7 @@
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
-185 = { # rural | NCA | 50000
+185 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1906,7 +1906,7 @@
     farmers = { culture = west_mexican religion = catholic size = 45700 }
 }
 
-186 = { # rural | WLG | 50000
+186 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -1944,7 +1944,7 @@
     farmers = { culture = white_legs religion = animist size = 6875 }
 }
 
-189 = { # rural | NCA | 50000
+189 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -2115,7 +2115,7 @@
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
-202 = { # rural | ZIO | 50000
+202 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -2309,7 +2309,7 @@
     slaves = { culture = legionary religion = cult_of_mars size = 10000 }
 }
 
-217 = { # rural | ZIO | 50000
+217 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -2338,7 +2338,7 @@
     slaves = { culture = legionary religion = cult_of_mars size = 10000 }
 }
 
-219 = { # rural | ZIO | 50000
+219 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -2480,7 +2480,7 @@
     slaves = { culture = legionary religion = cult_of_mars size = 10000 }
 }
 
-229 = { # rural | ZIO | 50000
+229 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }
@@ -2688,7 +2688,7 @@
     slaves = { culture = southwestern_tribal religion = animist size = 10000 }
 }
 
-242 = { # rural | ZIO | 50000
+242 = { # rural | unowned | 50000
     artisans = { culture = west_mexican religion = catholic size = 1000 }
     aristocrats = { culture = west_mexican religion = catholic size = 500 }
     bureaucrats = { culture = west_mexican religion = catholic size = 250 }

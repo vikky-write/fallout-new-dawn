@@ -1,7 +1,5 @@
 #Made with Vic2 Map Maker Tool by Dotdot :) 
 
-owner = ZIO
-controller = ZIO
 add_core = ZIO
 
 trade_goods = fish

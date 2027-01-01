@@ -20,7 +20,7 @@ IGoR_puir's six tiers replace the original national focus menu. Tier 1 is availa
 
 ## State population
 
-Starting markers are set in 1836 province history, excluding the six frontier regions. Annual checks begin in 1837 and use a 365-day cooldown independent of frontier settlement. Countries at war retain their markers. A country skipped during war is eligible again at the next peacetime sweep. An AI normally runs the census. In an all-human session a player can receive the census notice.
+Starting markers are set in 1836 province history, excluding the six frontier regions. Annual checks begin in 1837 and use a 365-day cooldown. Countries at war retain their markers. A country skipped during war is eligible again at the next peacetime sweep. An AI normally runs the census. In an all-human session a player can receive the census notice.
 
 Each owned part of a state gets one non-releasable marker core. National cores remain intact. Thresholds use the game's total_pops trigger. Each column is an inclusive minimum. Tiny covers everything below Small.
 
@@ -34,7 +34,7 @@ TIN, SMA, MED, LRG and HUG select the matching Acquire State, Acquire Core State
 
 ## Multiplayer checks
 
-1. Start in 1836 and advance past frontier settlement. Inspect a split state and confirm each owned province has one size marker alongside any national cores.
+1. Start in 1836 and confirm the six regions containing provinces 3, 5, 108, 134, 144 and 202 are unowned before unpausing. Inspect a split state and confirm each owned province has one size marker alongside any national cores.
 2. Compare two non-capital states of different sizes in the war-goal picker. Confirm each can only be selected at its own tier and compare peace costs. Test Negotiated Transfer between two human countries.
 3. Send a grant request, decline one and accept another. Compare both stockpiles. Confirm no host tools appear.
 4. Keep a country at war through the next census, then check the markers after peace and the next sweep.

@@ -3,8 +3,6 @@
 
 
 
-owner = ENC
-controller = ENC
 add_core = ENC
 
 trade_goods = fish
