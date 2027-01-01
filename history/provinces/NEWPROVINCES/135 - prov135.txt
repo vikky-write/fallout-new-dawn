@@ -4,6 +4,7 @@ owner = NVG
 controller = NVG
 add_core = NVG
 
+add_core = TIN # State population marker
 trade_goods = scrap
 terrain = steppe
 life_rating = 25

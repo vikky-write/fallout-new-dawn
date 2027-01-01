@@ -1,6 +1,7 @@
 #Made with Vic2 Map Maker Tool by Dotdot :) 
 owner = NCR
 controller = NCR
+add_core = SMA # State population marker
 trade_goods = iron
 terrain = mountain
 life_rating = 20

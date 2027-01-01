@@ -86,7 +86,7 @@ sea_zone = {
 }
 
 land_province = {
-	max_attrition = 5			#Maximum Attrition is 5
+	max_attrition = 10			#Maximum Attrition is 10
 	supply_limit = 5				
 }
 
@@ -94,9 +94,11 @@ land_province = {
 
 blockaded = 
 {
+	war_exhaustion = 0.02
 }
 
 no_adjacent_controlled = {
+	supply_limit = -3
 }
 
 
@@ -116,6 +118,7 @@ occupied = {
 
 
 nationalism = {
+
 }
 
 infrastructure = {
@@ -153,9 +156,13 @@ disarming = {
 }
 
 war_exhaustion = {
+	org_regain = -0.01
 	factory_throughput = -0.01
 	RGO_throughput = -0.01
 	cb_generation_speed_modifier = -0.02
+	tax_efficiency = -0.001
+    tariff_efficiency_modifier = -0.001
+	war_exhaustion = -0.01
 }
 
 
@@ -224,4 +231,5 @@ total_blockaded = {
 }
 
 in_bankrupcy = {
+	max_loan_modifier = -1.0
 }

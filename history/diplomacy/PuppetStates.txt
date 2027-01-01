@@ -1,0 +1,14 @@
+
+substate = {
+    first = NCR
+    second = ASC
+    start_date = 1836.1.1
+    end_date = 1937.1.1
+}
+
+substate = {
+    first = NCR
+    second = VCT
+    start_date = 1836.1.1
+    end_date = 1937.1.1
+}

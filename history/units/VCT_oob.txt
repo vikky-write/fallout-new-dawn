@@ -1,0 +1,29 @@
+army = {
+	name = "Vault City Guard"
+	location = 68
+	regiment = {
+		name = "Vault City Irregulars 6"
+		type = infantry
+		home = 68
+	}
+	regiment = {
+		name = "Vault City Irregulars 7"
+		type = infantry
+		home = 68
+	}
+	regiment = {
+		name = "Vault City Irregulars 8"
+		type = infantry
+		home = 54
+	}
+	regiment = {
+		name = "Vault City Irregulars 9"
+		type = infantry
+		home = 58
+	}
+	regiment = {
+		name = "Vault City Irregulars 10"
+		type = infantry
+		home = 63
+	}
+}

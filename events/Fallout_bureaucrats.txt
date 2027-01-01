@@ -1,0 +1,21 @@
+country_event = {
+    id = 40404040
+    title = "mp_bureaucrats_title"
+    desc = "mp_bureaucrats_desc"
+    picture = "Opiumwar"
+    is_triggered_only = yes
+
+    option = {
+        name = "OK"
+        any_owned = {
+            any_pop = {
+                limit = {
+                    type = bureaucrats
+                    is_primary_culture = no
+                    is_accepted_culture = no
+                }
+                pop_type = artisans
+            }
+        }
+    }
+}

@@ -4,6 +4,7 @@ owner = A80
 controller = A80
 add_core = A80
 
+add_core = TIN # State population marker
 trade_goods = cattle
 terrain = steppe
 life_rating = 25

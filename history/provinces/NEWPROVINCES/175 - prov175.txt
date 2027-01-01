@@ -3,6 +3,7 @@
 owner = NCR
 controller = NCR
 
+add_core = SMA # State population marker
 trade_goods = energy_cells
 terrain = bunker
 life_rating = 20

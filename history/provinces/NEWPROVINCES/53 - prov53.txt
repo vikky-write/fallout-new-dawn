@@ -2,6 +2,7 @@
 owner = NCR
 controller = NCR
 add_core = NCR
+add_core = MED # State population marker
 trade_goods = precious_metal
 terrain = urban
 life_rating = 30

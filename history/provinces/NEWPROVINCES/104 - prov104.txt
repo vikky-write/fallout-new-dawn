@@ -1,9 +1,10 @@
 #Made with Vic2 Map Maker Tool by Dotdot :) 
 
-owner = NCR
-controller = NCR
-add_core = NCR
+owner = ASC
+controller = ASC
+add_core = ASC
 
+add_core = LRG # State population marker
 trade_goods = fruit
 terrain = hills
 life_rating = 25

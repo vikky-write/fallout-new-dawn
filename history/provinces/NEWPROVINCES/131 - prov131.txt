@@ -4,6 +4,7 @@ owner = NCR
 controller = NCR
 add_core = NVG
 
+add_core = MED # State population marker
 trade_goods = grain
 terrain = urban
 life_rating = 25

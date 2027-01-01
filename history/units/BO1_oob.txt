@@ -42,6 +42,6 @@ army = {
 	regiment = {
 		name = "BO1 Power Armor 6"
 		type = power_armor
-		home = 148
+		home = 39
 	}
 }

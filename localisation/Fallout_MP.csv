@@ -1,0 +1,331 @@
+TIN;Tiny State;;;;;;;;;;;;;x
+TIN_ADJ;Tiny State;;;;;;;;;;;;;x
+SMA;Small State;;;;;;;;;;;;;x
+SMA_ADJ;Small State;;;;;;;;;;;;;x
+MED;Medium State;;;;;;;;;;;;;x
+MED_ADJ;Medium State;;;;;;;;;;;;;x
+LRG;Large State;;;;;;;;;;;;;x
+LRG_ADJ;Large State;;;;;;;;;;;;;x
+HUG;Huge State;;;;;;;;;;;;;x
+HUG_ADJ;Huge State;;;;;;;;;;;;;x
+mp_marker_party;State Census;;;;;;;;;;;;;x
+sizing_cooldown;Annual state census;;;;;;;;;;;;;x
+mp_census_title;State census;;;;;;;;;;;;;x
+mp_census_desc;State population markers have been updated for countries at peace.;;;;;;;;;;;;;x
+show_extra_decisions_title;Show multiplayer tools;;;;;;;;;;;;;x
+hide_extra_decisions_title;Hide multiplayer tools;;;;;;;;;;;;;x
+show_extra_decisions_desc;Manage aid, subjects, research schools and national values.;;;;;;;;;;;;;x
+hide_extra_decisions_desc;Close the multiplayer menu without changing any policies.;;;;;;;;;;;;;x
+gtfo_A80_title;Release 80s;;;;;;;;;;;;;x
+gtfo_A80_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_BO1_title;Release Western Brotherhood of Steel;;;;;;;;;;;;;x
+gtfo_BO1_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_DNV_title;Release Denver;;;;;;;;;;;;;x
+gtfo_DNV_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_ENC_title;Release The Enclave;;;;;;;;;;;;;x
+gtfo_ENC_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_KHA_title;Release Great Khans;;;;;;;;;;;;;x
+gtfo_KHA_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_LEG_title;Release The Legion;;;;;;;;;;;;;x
+gtfo_LEG_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_NCA_title;Release New Canaan;;;;;;;;;;;;;x
+gtfo_NCA_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_NCR_title;Release New California Republic;;;;;;;;;;;;;x
+gtfo_NCR_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_NVG_title;Release New Vegas;;;;;;;;;;;;;x
+gtfo_NVG_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_SHV_title;Release The Shi;;;;;;;;;;;;;x
+gtfo_SHV_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_WLG_title;Release White Legs;;;;;;;;;;;;;x
+gtfo_WLG_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+gtfo_ZIO_title;Release Tribes of Zion;;;;;;;;;;;;;x
+gtfo_ZIO_desc;End vassal status and remove 100 influence.;;;;;;;;;;;;;x
+EVT199936OPTA;Coal;;;;;;;;;;;;;x
+EVT199936OPTB;Iron;;;;;;;;;;;;;x
+EVT199936OPTC;Sulphur;;;;;;;;;;;;;x
+EVT199936OPTD;I'd rather not change anything.;;;;;;;;;;;;;x
+EVT199937OPTA;Wool;;;;;;;;;;;;;x
+EVT199937OPTB;Silk;;;;;;;;;;;;;x
+EVT199937OPTC;Cotton;;;;;;;;;;;;;x
+EVT199937OPTD;Cattle;;;;;;;;;;;;;x
+EVT199937OPTE;Fish;;;;;;;;;;;;;x
+EVT199937OPTF;Fruit;;;;;;;;;;;;;x
+EVT199937OPTG;Grain;;;;;;;;;;;;;x
+EVT199937OPTH;I'd rather not change anything.;;;;;;;;;;;;;x
+EVTDESC199936;Select one of the following Goods you would like to replace an existing RGO with!\n[佈NOTE呆]: Cool down is 5 years for every option and 1 year for not choosing.\n\n\n\n刪IMPORTANT\n\n刪Mouse over each option to see what province is being targeted.;;;;;;;;;;;;;x
+EVTDESC199937;Select one of the following Goods you would like to replace an existing RGO with!\n[佈NOTE呆]: Cool down is 5 years for every option and 1 year for not choosing.\n\n\n\n刪IMPORTANT\n\n刪Mouse over each option to see what province is being targeted.;;;;;;;;;;;;;x
+EVTDESC199938;Select one of the following Goods you would like to replace an existing RGO with!\n[佈NOTE呆]: Cool down is 5 years for every option and 1 year for not choosing.\n\n\n\n刪IMPORTANT\n\n刪Mouse over each option to see what province is being targeted.;;;;;;;;;;;;;x
+EVTDESC199939;Select one of the following Goods you would like to replace an existing RGO with!\n[佈NOTE呆]: Cool down is 5 years for every option and 1 year for not choosing.\n\n\n\n刪IMPORTANT\n\n刪Mouse over each option to see what province is being targeted.;;;;;;;;;;;;;x
+EVTDESCgiveaeroplanes;$FROMCOUNTRY$ has asked us for a shipment of vertibirds. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgiveammunition;$FROMCOUNTRY$ has asked us for a shipment of ammunition. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgiveartillery;$FROMCOUNTRY$ has asked us for a shipment of artillery. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgivebarrels;$FROMCOUNTRY$ has asked us for a shipment of tank barrels. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgivecannedfood;$FROMCOUNTRY$ has asked us for a shipment of canned food. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgiveclipperconvoys;$FROMCOUNTRY$ has asked us for a shipment of clipper convoys. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgivefuel;$FROMCOUNTRY$ has asked us for a shipment of fuel. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgivemoney;$FROMCOUNTRY$ has asked us for a grant. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgivesmallarms;$FROMCOUNTRY$ has asked us for a shipment of small arms. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgivesteamerconvoys;$FROMCOUNTRY$ has asked us for a shipment of steamer convoys. Shall we give it to them?;;;;;;;;;;;;;x
+EVTDESCgrantoptions;In order to give player grants or military supplies, select the enable giving aid option. If you wish to automatically deny grants and military supplies, select the deny giving aid option. If you are asking for a money grant or military supplies, select the type of aid you wish to receive. Note that if you wish to give military supplies to another player, you must manually set your stockpile.;;;;;;;;;;;;;x
+EVTDESCinsufficientmoney;We do not have the required stockpile of supplies that we wish to send.;;;;;;;;;;;;;x
+EVTNAME199936;Mining RGO Change (State);;;;;;;;;;;;;x
+EVTNAME199937;Agriculture RGO Change (State);;;;;;;;;;;;;x
+EVTNAME199938;Mining RGO Change (Colony);;;;;;;;;;;;;x
+EVTNAME199939;Agriculture RGO Change (Colony);;;;;;;;;;;;;x
+EVTNAMEgiveaeroplanes;$FROMCOUNTRY$ Requests Vertibirds;;;;;;;;;;;;;x
+EVTNAMEgiveammunition;$FROMCOUNTRY$ Requests Ammunition;;;;;;;;;;;;;x
+EVTNAMEgiveartillery;$FROMCOUNTRY$ Requests Artillery;;;;;;;;;;;;;x
+EVTNAMEgivebarrels;$FROMCOUNTRY$ Requests Tank Barrels;;;;;;;;;;;;;x
+EVTNAMEgivecannedfood;$FROMCOUNTRY$ Requests Canned Food;;;;;;;;;;;;;x
+EVTNAMEgiveclipperconvoys;$FROMCOUNTRY$ Requests Clipper Convoys;;;;;;;;;;;;;x
+EVTNAMEgivefuel;$FROMCOUNTRY$ Requests Fuel;;;;;;;;;;;;;x
+EVTNAMEgivemoney;$FROMCOUNTRY$ Requests a Grant;;;;;;;;;;;;;x
+EVTNAMEgivesmallarms;$FROMCOUNTRY$ Requests Small Arms;;;;;;;;;;;;;x
+EVTNAMEgivesteamerconvoys;$FROMCOUNTRY$ Requests Steamer Convoys;;;;;;;;;;;;;x
+EVTNAMEgrantoptions;Grant Options;;;;;;;;;;;;;x
+EVTNAMEinsufficientmoney;Insufficient Stockpile;;;;;;;;;;;;;x
+EVTOPTAinsufficientmoney;Ok.;;;;;;;;;;;;;x
+Give_0.05M_Grant;Give them 50,000.;;;;;;;;;;;;;x
+Give_0.1M_Grant;Give them 100,000.;;;;;;;;;;;;;x
+Give_0.25M_Grant;Give them 250,000.;;;;;;;;;;;;;x
+Give_0.5M_Grant;Give them 500,000.;;;;;;;;;;;;;x
+Give_1000_Ammunition;Give them 1000.;;;;;;;;;;;;;x
+Give_1000_Artillery;Give them 1000.;;;;;;;;;;;;;x
+Give_1000_Canned_Food;Give them 1000.;;;;;;;;;;;;;x
+Give_1000_Clipper_Convoys;Give them 1000.;;;;;;;;;;;;;x
+Give_1000_Small_Arms;Give them 1000.;;;;;;;;;;;;;x
+Give_1000_Steamer_Convoys;Give them 1000.;;;;;;;;;;;;;x
+Give_1000_aeroplanes;Give them 1000.;;;;;;;;;;;;;x
+Give_1000_barrels;Give them 1000.;;;;;;;;;;;;;x
+Give_1000_fuel;Give them 1000.;;;;;;;;;;;;;x
+Give_1500_Ammunition;Give them 1500.;;;;;;;;;;;;;x
+Give_1500_Artillery;Give them 1500.;;;;;;;;;;;;;x
+Give_1500_Canned_Food;Give them 1500.;;;;;;;;;;;;;x
+Give_1500_Clipper_Convoys;Give them 1500.;;;;;;;;;;;;;x
+Give_1500_Small_Arms;Give them 1500.;;;;;;;;;;;;;x
+Give_1500_Steamer_Convoys;Give them 1500.;;;;;;;;;;;;;x
+Give_1500_aeroplanes;Give them 1500.;;;;;;;;;;;;;x
+Give_1500_barrels;Give them 1500.;;;;;;;;;;;;;x
+Give_1500_fuel;Give them 1500.;;;;;;;;;;;;;x
+Give_1999_Ammunition;Give them 1999.;;;;;;;;;;;;;x
+Give_1999_Artillery;Give them 1999.;;;;;;;;;;;;;x
+Give_1999_Canned_Food;Give them 1999.;;;;;;;;;;;;;x
+Give_1999_Clipper_Convoys;Give them 1999.;;;;;;;;;;;;;x
+Give_1999_Small_Arms;Give them 1999.;;;;;;;;;;;;;x
+Give_1999_Steamer_Convoys;Give them 1999.;;;;;;;;;;;;;x
+Give_1999_aeroplanes;Give them 1999.;;;;;;;;;;;;;x
+Give_1999_barrels;Give them 1999.;;;;;;;;;;;;;x
+Give_1999_fuel;Give them 1999.;;;;;;;;;;;;;x
+Give_1M_Grant;Give them 1,000,000.;;;;;;;;;;;;;x
+Give_200_Ammunition;Give them 200.;;;;;;;;;;;;;x
+Give_200_Artillery;Give them 200.;;;;;;;;;;;;;x
+Give_200_Canned_Food;Give them 200.;;;;;;;;;;;;;x
+Give_200_Clipper_Convoys;Give them 200.;;;;;;;;;;;;;x
+Give_200_Small_Arms;Give them 200.;;;;;;;;;;;;;x
+Give_200_Steamer_Convoys;Give them 200.;;;;;;;;;;;;;x
+Give_200_aeroplanes;Give them 200.;;;;;;;;;;;;;x
+Give_200_barrels;Give them 200.;;;;;;;;;;;;;x
+Give_200_fuel;Give them 200.;;;;;;;;;;;;;x
+Give_2M_Grant;Give them 2,000,000.;;;;;;;;;;;;;x
+Give_500_Ammunition;Give them 500.;;;;;;;;;;;;;x
+Give_500_Artillery;Give them 500.;;;;;;;;;;;;;x
+Give_500_Canned_Food;Give them 500.;;;;;;;;;;;;;x
+Give_500_Clipper_Convoys;Give them 500.;;;;;;;;;;;;;x
+Give_500_Small_Arms;Give them 500.;;;;;;;;;;;;;x
+Give_500_Steamer_Convoys;Give them 500.;;;;;;;;;;;;;x
+Give_500_aeroplanes;Give them 500.;;;;;;;;;;;;;x
+Give_500_barrels;Give them 500.;;;;;;;;;;;;;x
+Give_500_fuel;Give them 500.;;;;;;;;;;;;;x
+Give_Nothing;Don't give anything.;;;;;;;;;;;;;x
+acquire_core_state_huge;Acquire Huge Core;;;;;;;;;;;;;x
+acquire_core_state_huge_desc;Acquire an enemy 即huge state劬 where we have 即core provinces.劬;;;;;;;;;;;;;x
+acquire_core_state_huge_setup;Acquire huge core $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+acquire_core_state_huge_short;Acquire $STATE$;;;;;;;;;;;;;x
+acquire_core_state_large;Acquire Large Core;;;;;;;;;;;;;x
+acquire_core_state_large_desc;Acquire an enemy 即large state劬 where we have 即core provinces.劬;;;;;;;;;;;;;x
+acquire_core_state_large_setup;Acquire large core $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+acquire_core_state_large_short;Acquire $STATE$;;;;;;;;;;;;;x
+acquire_core_state_medium;Acquire Medium Core;;;;;;;;;;;;;x
+acquire_core_state_medium_desc;Acquire an enemy 即medium state劬 where we have 即core provinces.劬;;;;;;;;;;;;;x
+acquire_core_state_medium_setup;Acquire medium core $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+acquire_core_state_medium_short;Acquire $STATE$;;;;;;;;;;;;;x
+acquire_core_state_small;Acquire Small Core;;;;;;;;;;;;;x
+acquire_core_state_small_desc;Acquire an enemy 即small state劬 where we have 即core provinces.劬;;;;;;;;;;;;;x
+acquire_core_state_small_setup;Acquire small core $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+acquire_core_state_small_short;Acquire $STATE$;;;;;;;;;;;;;x
+acquire_core_state_tiny;Acquire Tiny Core;;;;;;;;;;;;;x
+acquire_core_state_tiny_desc;Acquire an enemy 即tiny state劬 where we have 即core provinces.劬;;;;;;;;;;;;;x
+acquire_core_state_tiny_setup;Acquire tiny core $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+acquire_core_state_tiny_short;Acquire $STATE$;;;;;;;;;;;;;x
+acquire_state_huge;Acquire Huge State;;;;;;;;;;;;;x
+acquire_state_huge_desc;Acquire an enemy 即huge state劬.;;;;;;;;;;;;;x
+acquire_state_huge_setup;Demand that $RECIPIENT$ cede its huge state.;;;;;;;;;;;;;x
+acquire_state_huge_short;Acquire Huge State $STATE$.;;;;;;;;;;;;;x
+acquire_state_large;Acquire Large State;;;;;;;;;;;;;x
+acquire_state_large_desc;Acquire an enemy 即large state劬.;;;;;;;;;;;;;x
+acquire_state_large_setup;Demand that $RECIPIENT$ cede its large state.;;;;;;;;;;;;;x
+acquire_state_large_short;Acquire Large State $STATE$.;;;;;;;;;;;;;x
+acquire_state_medium;Acquire Medium State;;;;;;;;;;;;;x
+acquire_state_medium_desc;Acquire an enemy 即medium state劬.;;;;;;;;;;;;;x
+acquire_state_medium_setup;Demand that $RECIPIENT$ cede its medium state.;;;;;;;;;;;;;x
+acquire_state_medium_short;Acquire Medium State $STATE$.;;;;;;;;;;;;;x
+acquire_state_small;Acquire Small State;;;;;;;;;;;;;x
+acquire_state_small_desc;Acquire an enemy 即small state劬.;;;;;;;;;;;;;x
+acquire_state_small_setup;Demand that $RECIPIENT$ cede its small state.;;;;;;;;;;;;;x
+acquire_state_small_short;Acquire Small State $STATE$.;;;;;;;;;;;;;x
+acquire_state_tiny;Acquire Tiny State;;;;;;;;;;;;;x
+acquire_state_tiny_desc;Acquire an enemy 即tiny state劬.;;;;;;;;;;;;;x
+acquire_state_tiny_setup;Demand that $RECIPIENT$ cede its tiny state.;;;;;;;;;;;;;x
+acquire_state_tiny_short;Acquire Tiny State $STATE$.;;;;;;;;;;;;;x
+change_national_value_off_desc;Hide National Value Decisions.\n\nNote: If you don't see any options, scroll down in your decisions menu to see options that are currently unavailable to you.;;;;;;;;;;;;;x
+change_national_value_off_title;Change National Value (Showing);;;;;;;;;;;;;x
+change_national_value_on_desc;Show National Value Decisions.;;;;;;;;;;;;;x
+change_national_value_on_title;Change National Value (Hidden);;;;;;;;;;;;;x
+change_tech_school_off_desc;Hide Tech School Decisions\n\nNote: If you don't see any options, scroll down in your decisions menu to see options that are currently unavailable to you.;;;;;;;;;;;;;x
+change_tech_school_off_title;Change Tech School (Showing);;;;;;;;;;;;;x
+change_tech_school_on_desc;Show Tech School Decisions;;;;;;;;;;;;;x
+change_tech_school_on_title;Change Tech School (Hidden);;;;;;;;;;;;;x
+conquest_low;Minor Conquest;;;;;;;;;;;;;x
+conquest_low_desc;Annex a 即country劬 of small size and population by conquest;;;;;;;;;;;;;x
+conquest_low_setup;Annex minor nation of $RECIPIENT$;;;;;;;;;;;;;x
+conquest_low_short;Annex $RECIPIENT$;;;;;;;;;;;;;x
+demand_colony_for_allies;Demand Colony for Ally;;;;;;;;;;;;;x
+demand_colony_for_allies_desc;Demand that an enemy nation cede a colonial region to another 即country劬 in the game;;;;;;;;;;;;;x
+demand_colony_for_allies_setup;Demand the cession of $STATE$ from $RECIPIENT$ for $THIRD$;;;;;;;;;;;;;x
+demand_colony_for_allies_short;$THIRD$ acquires $STATE$;;;;;;;;;;;;;x
+demand_concession_casus_belli_huge;Huge State Concession;;;;;;;;;;;;;x
+demand_concession_casus_belli_huge_desc;Demand a 即huge state劬 concession.;;;;;;;;;;;;;x
+demand_concession_casus_belli_huge_setup;Demand that $RECIPIENT$ cede its huge state.;;;;;;;;;;;;;x
+demand_concession_casus_belli_huge_short;Demand Huge State $STATE$.;;;;;;;;;;;;;x
+demand_concession_casus_belli_large;Large State Concession;;;;;;;;;;;;;x
+demand_concession_casus_belli_large_desc;Demand a 即large state劬 concession.;;;;;;;;;;;;;x
+demand_concession_casus_belli_large_setup;Demand that $RECIPIENT$ cede its large state.;;;;;;;;;;;;;x
+demand_concession_casus_belli_large_short;Demand Large State $STATE$.;;;;;;;;;;;;;x
+demand_concession_casus_belli_medium;Medium State Concession;;;;;;;;;;;;;x
+demand_concession_casus_belli_medium_desc;Demand a 即medium state劬 concession.;;;;;;;;;;;;;x
+demand_concession_casus_belli_medium_setup;Demand that $RECIPIENT$ cede its medium state.;;;;;;;;;;;;;x
+demand_concession_casus_belli_medium_short;Demand Medium State $STATE$.;;;;;;;;;;;;;x
+demand_concession_casus_belli_small;Small State Concession;;;;;;;;;;;;;x
+demand_concession_casus_belli_small_desc;Demand a 即small state劬 concession.;;;;;;;;;;;;;x
+demand_concession_casus_belli_small_setup;Demand that $RECIPIENT$ cede its small state.;;;;;;;;;;;;;x
+demand_concession_casus_belli_small_short;Demand Small State $STATE$.;;;;;;;;;;;;;x
+demand_concession_casus_belli_tiny;Tiny State Concession;;;;;;;;;;;;;x
+demand_concession_casus_belli_tiny_desc;Demand a 即tiny state劬 concession.;;;;;;;;;;;;;x
+demand_concession_casus_belli_tiny_setup;Demand that $RECIPIENT$ cede its tiny state.;;;;;;;;;;;;;x
+demand_concession_casus_belli_tiny_short;Demand Tiny State $STATE$.;;;;;;;;;;;;;x
+demand_for_allies;Demand for Ally;;;;;;;;;;;;;x
+demand_for_allies_desc;Demand that an enemy nation cede a state to another 即country劬 in the game;;;;;;;;;;;;;x
+demand_for_allies_setup;Demand the cession of $STATE$ from $RECIPIENT$ for $THIRD$;;;;;;;;;;;;;x
+demand_for_allies_short;$THIRD$ acquires $STATE$;;;;;;;;;;;;;x
+demand_reperations;Demand Reparations;;;;;;;;;;;;;x
+demand_reperations_desc;Force another 即country劬 to pay reparations to us;;;;;;;;;;;;;x
+demand_reperations_setup;Make $RECIPIENT$ pay reparations;;;;;;;;;;;;;x
+demand_reperations_short;Make $RECIPIENT$ pay reparations;;;;;;;;;;;;;x
+free_peoples_huge;Free People Huge State;;;;;;;;;;;;;x
+free_peoples_huge_desc;Liberate a 即country劬's state from its oppressors.;;;;;;;;;;;;;x
+free_peoples_huge_setup;Hand $STATE$ back to $THIRD$ from $RECIPIENT$.;;;;;;;;;;;;;x
+free_peoples_huge_short;$THIRD$ acquires $STATE$.;;;;;;;;;;;;;x
+free_peoples_large;Free People Large State;;;;;;;;;;;;;x
+free_peoples_large_desc;Liberate a 即country劬's state from its oppressors.;;;;;;;;;;;;;x
+free_peoples_large_setup;Hand $STATE$ back to $THIRD$ from $RECIPIENT$.;;;;;;;;;;;;;x
+free_peoples_large_short;$THIRD$ acquires $STATE$.;;;;;;;;;;;;;x
+free_peoples_medium;Free People Medium State;;;;;;;;;;;;;x
+free_peoples_medium_desc;Liberate a 即country劬's state from its oppressors.;;;;;;;;;;;;;x
+free_peoples_medium_setup;Hand $STATE$ back to $THIRD$ from $RECIPIENT$.;;;;;;;;;;;;;x
+free_peoples_medium_short;$THIRD$ acquires $STATE$.;;;;;;;;;;;;;x
+free_peoples_small;Free People Small State;;;;;;;;;;;;;x
+free_peoples_small_desc;Liberate a 即country劬's state from its oppressors.;;;;;;;;;;;;;x
+free_peoples_small_setup;Hand $STATE$ back to $THIRD$ from $RECIPIENT$.;;;;;;;;;;;;;x
+free_peoples_small_short;$THIRD$ acquires $STATE$.;;;;;;;;;;;;;x
+free_peoples_tiny;Free People Tiny State;;;;;;;;;;;;;x
+free_peoples_tiny_desc;Liberate a 即country劬's state from its oppressors.;;;;;;;;;;;;;x
+free_peoples_tiny_setup;Hand $STATE$ back to $THIRD$ from $RECIPIENT$.;;;;;;;;;;;;;x
+free_peoples_tiny_short;$THIRD$ acquires $STATE$.;;;;;;;;;;;;;x
+generic_neutrality;Political Neutrality;;;;;;;;;;;;;x
+gtfo_off_desc;Your decision list will now be uncluttered!;;;;;;;;;;;;;x
+gtfo_off_title;Disable 'Release Vassal' decisions;;;;;;;;;;;;;x
+gtfo_on_desc;The Release Vassal decisions allow you to release vassals, and are otherwise kept hidden from view to avoid having them clutter up your decision list.;;;;;;;;;;;;;x
+gtfo_on_title;Enable 'Release Vassal' decisions;;;;;;;;;;;;;x
+make_puppet_large;Make Large Puppet;;;;;;;;;;;;;x
+make_puppet_large_desc;Puppet a 即country劬 of respectable size and population by aggression;;;;;;;;;;;;;x
+make_puppet_large_setup;Puppet the nation of $RECIPIENT$;;;;;;;;;;;;;x
+make_puppet_large_short;Puppet $RECIPIENT$;;;;;;;;;;;;;x
+make_puppet_small;Make Small Puppet;;;;;;;;;;;;;x
+make_puppet_small_desc;Puppet a 即country劬 of small size and population by aggression;;;;;;;;;;;;;x
+make_puppet_small_setup;Puppet the minor nation of $RECIPIENT$;;;;;;;;;;;;;x
+make_puppet_small_short;Puppet $RECIPIENT$;;;;;;;;;;;;;x
+national_confusion;National Confusion;;;;;;;;;;;;;x
+negotiated_transfer;Negotiated Transfer;;;;;;;;;;;;;x
+negotiated_transfer_desc;Transfer a state or colonial region to another country with no effect on infamy, prestige, or jingoism;;;;;;;;;;;;;x
+negotiated_transfer_setup;Transfer $STATE$ from our country to $RECIPIENT$;;;;;;;;;;;;;x
+negotiated_transfer_short;$RECIPIENT$ receives $STATE$ from us;;;;;;;;;;;;;x
+neutrality;Political Neutrality;;;;;;;;;;;;;x
+no_more_war_reperations;No More War Reperations Can be Added on You.;;;;;;;;;;;;;x
+nv_diplomacy;Diplomacy;;;;;;;;;;;;;x
+nv_education;Education;;;;;;;;;;;;;x
+nv_productivity;Productivity;;;;;;;;;;;;;x
+place_in_the_sun_huge;Huge Place in the Sun;;;;;;;;;;;;;x
+place_in_the_sun_huge_desc;Demand a 即huge state劬 colony.;;;;;;;;;;;;;x
+place_in_the_sun_huge_setup;Acquire Huge State $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+place_in_the_sun_huge_short;Acquire Huge State $STATE$.;;;;;;;;;;;;;x
+place_in_the_sun_large;Large Place in the Sun;;;;;;;;;;;;;x
+place_in_the_sun_large_desc;Demand a 即large state劬 colony.;;;;;;;;;;;;;x
+place_in_the_sun_large_setup;Acquire Large State $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+place_in_the_sun_large_short;Acquire Large State $STATE$.;;;;;;;;;;;;;x
+place_in_the_sun_medium;Medium Place in the Sun;;;;;;;;;;;;;x
+place_in_the_sun_medium_desc;Demand a 即medium state劬 colony.;;;;;;;;;;;;;x
+place_in_the_sun_medium_setup;Acquire Medium State $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+place_in_the_sun_medium_short;Acquire Medium State $STATE$.;;;;;;;;;;;;;x
+place_in_the_sun_small;Small Place in the Sun;;;;;;;;;;;;;x
+place_in_the_sun_small_desc;Demand a 即small state劬 colony.;;;;;;;;;;;;;x
+place_in_the_sun_small_setup;Acquire Small State $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+place_in_the_sun_small_short;Acquire Small State $STATE$.;;;;;;;;;;;;;x
+place_in_the_sun_tiny;Tiny Place in the Sun;;;;;;;;;;;;;x
+place_in_the_sun_tiny_desc;Demand a 即tiny state劬 colony.;;;;;;;;;;;;;x
+place_in_the_sun_tiny_setup;Acquire Tiny State $STATE$ from $RECIPIENT$.;;;;;;;;;;;;;x
+place_in_the_sun_tiny_short;Acquire Tiny State $STATE$.;;;;;;;;;;;;;x
+requested_grant;Requested Grant;;;;;;;;;;;;;x
+rgo_change_agriculture_colony_desc;Allows the switching of a single colonial RGO province of the following types: Grain, Fruit, Fish, Cattle, Wool, Cotton, or Silk into Grain, Fruit, Fish, Cattle, Wool, Cotton, or Silk. This Decision has a 5 year cooldown.\n\nShares cooldowns with 即Change Agriculture RGO (State);;;;;;;;;;;;;x
+rgo_change_agriculture_colony_title;佈Change Agriculture RGO (Colony);;;;;;;;;;;;;x
+rgo_change_agriculture_desc;Allows the switching of a single non-colonial RGO province of the following types: Grain, Fruit, Fish, Cattle, Wool, Cotton, or Silk into Grain, Fruit, Fish, Cattle, Wool, Cotton, or Silk. This Decision has a 5 year cooldown.\n\nShares cooldowns with 佈Change Agriculture RGO (Colony);;;;;;;;;;;;;x
+rgo_change_agriculture_title;即Change Agriculture RGO (State);;;;;;;;;;;;;x
+rgo_change_mining_colony_desc;Allows the switching of a single colonial RGO province of the following types: Coal, Iron, or Sulphur into Coal, Iron, or Sulphur. This Decision has a 5 year cooldown.\n\nShares cooldowns with 即Change Mining RGO (State);;;;;;;;;;;;;x
+rgo_change_mining_colony_title;佈Change Mining RGO (Colony);;;;;;;;;;;;;x
+rgo_change_mining_desc;Allows the switching of a single non-colonial RGO province of the following types: Coal, Iron, or Sulphur into Coal, Iron, or Sulphur. This Decision has a 5 year cooldown.\n\nShares cooldowns with 佈Change Mining RGO (Colony);;;;;;;;;;;;;x
+rgo_change_mining_title;即Change Mining RGO (State);;;;;;;;;;;;;x
+rgo_changed_farm;Farm RGO Change Cooldown;;;;;;;;;;;;;x
+rgo_changed_mine;Mine RGO Change Cooldown;;;;;;;;;;;;;x
+rgo_changes_off_desc;Hide Change RGO Options\n\nNote: If you don't see any options, scroll down in your decisions menu to see options that are currently unavailable to you.;;;;;;;;;;;;;x
+rgo_changes_off_title;Change RGO Options (Showing);;;;;;;;;;;;;x
+rgo_changes_on_desc;Show Change RGO Options;;;;;;;;;;;;;x
+rgo_changes_on_title;Change RGO Options (Hidden);;;;;;;;;;;;;x
+status_quo;Status Quo;;;;;;;;;;;;;x
+switch_to_diplomacy_desc;The channels of power require an eye for detail, a fine touch, and a silver tongue. Let our people focus our energies into refining these qualities so we may be masters over those who are less.. refined.\n\n即The modifiers for this NV are:劬\n佈Diplomatic Points Generation: +200%\nBase Influence Points Generation: +50%\nInfamy Decay Speed: +100%\nFaster CB Generation Speed: +50%劬;;;;;;;;;;;;;x
+switch_to_diplomacy_title;Embrace the Ideal of Diplomacy;;;;;;;;;;;;;x
+switch_to_education_desc;Our people must look forward, ignoring the wanton worries of our rivals. Wield logic and rationality to march forward!\n\n即The modifiers for this NV are:劬\n佈Education Efficiency: +40%\nCulture Tech Research Bonus: +5%劬;;;;;;;;;;;;;x
+switch_to_education_title;Embrace the Ideal of Education;;;;;;;;;;;;;x
+switch_to_equality_desc;It is time for our nation to change the character of our people, to encourage them to embrace the values of equality and social fairness above all else.\n\n即The modifiers for this NV are:劬\n佈Bonus Assimilation Rate: +50%\nCulture Tech Research Bonus: +5%劬;;;;;;;;;;;;;x
+switch_to_equality_title;Embrace the Ideal of Equality;;;;;;;;;;;;;x
+switch_to_order_desc;The foreigners progress and dominate through an orderly and organized society, based on a sense of duty to their country. If we were to embrace this ideal, we might strive as they do.\n\n即The modifiers for this NV are:劬\n佈Organization Regain Rate: +5%\nLand Unit Starting Experience: +5%\nLeadership Points Gain: +100%\nArmy Tech Research Bonus: +5%劬;;;;;;;;;;;;;x
+switch_to_order_title;Embrace the Ideal of Order;;;;;;;;;;;;;x
+switch_to_production_desc;The foreigners progress through an industrious society based on hard work. If we were to embrace this ideal, we might progress as they do.\n\n即The modifiers for this NV are:劬\n佈Factory Input: -5%\nFactory Output: +25%\n佈Commerce Tech Research Bonus: +5%\nIndustry Tech Research Bonus: +5%劬;;;;;;;;;;;;;x
+switch_to_production_title;Embrace the Ideal of Productivity;;;;;;;;;;;;;x
+switched_production;Switched Production;;;;;;;;;;;;;x
+take_capital;Take Capital;;;;;;;;;;;;;x
+take_capital_desc;Take the Capital region of a 即country劬 and force them to move their capital elsewhere;;;;;;;;;;;;;x
+take_capital_setup;Take Capital region $STATE$ of $RECIPIENT$;;;;;;;;;;;;;x
+take_capital_short;Takes Capital from $RECIPIENT$;;;;;;;;;;;;;x
+take_puppet;Steal Puppet;;;;;;;;;;;;;x
+take_puppet_desc;Steal a 即puppet劬 from its sovereign nation;;;;;;;;;;;;;x
+take_puppet_setup;Steal $THIRD$ from $RECIPIENT$;;;;;;;;;;;;;x
+take_puppet_short;$THIRD$ is brought under our control;;;;;;;;;;;;;x
+z1manage_grants_desc;Triggers an event that lets you enable giving grants, deny giving grants, or request money and military goods from other human players.;;;;;;;;;;;;;x
+z1manage_grants_title;即Manage Money Grants and Military Supplies Aid;;;;;;;;;;;;;x
+AGRESSION_WAR_GUNBOAT_NAME;$ORDER$$FIRST$ intervention in $SECOND_COUNTRY$;;;;;;;;;;;;;x
+AGRESSION_WAR_BOXER_NAME;$ORDER$Boxer Rebellion;;;;;;;;;;;;;x
+AGRESSION_WAR_PUPPET_NAME;$ORDER$War of $FIRST$ Control Over $SECOND_COUNTRY$;;;;;;;;;;;;;x
+AGRESSION_WAR_HUMILIATE_NAME;$ORDER$$FIRST$ War to Humiliate $SECOND$;;;;;;;;;;;;;x
+NORMAL_WAR_NEGOTIATE_NAME;$ORDER$$SECOND$ Transfer of $STATE$ to $FIRST_COUNTRY$;;;;;;;;;;;;;x
+AGRESSION_WAR_NEGOTIATE_NAME;$ORDER$$SECOND$ Transfer of $STATE$ to $FIRST_COUNTRY$;;;;;;;;;;;;;x
+NORMAL_WAR_FORALLIES_NAME;$ORDER$$FIRST$ Conquest of $STATE$ for $COUNTRY$;;;;;;;;;;;;;x
+AGRESSION_WAR_FORALLIES_NAME;$ORDER$$FIRST$ Conquest of $STATE$ for $COUNTRY$;;;;;;;;;;;;;x

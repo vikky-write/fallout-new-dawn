@@ -4,6 +4,7 @@ owner = LEG
 controller = LEG
 add_core = LEG
 
+add_core = SMA # State population marker
 trade_goods = timber
 terrain = mountain
 life_rating = 20

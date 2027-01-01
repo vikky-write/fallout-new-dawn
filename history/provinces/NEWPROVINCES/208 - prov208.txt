@@ -4,6 +4,7 @@ owner = NCA
 controller = NCA
 add_core = NCA
 
+add_core = SMA # State population marker
 trade_goods = fruit
 terrain = farmlands
 life_rating = 30

@@ -4,6 +4,7 @@ owner = BO1
 controller = BO1
 add_core = BO1
 
+add_core = TIN # State population marker
 trade_goods = cattle
 terrain = bunker
 life_rating = 25

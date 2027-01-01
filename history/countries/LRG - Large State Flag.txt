@@ -1,0 +1,6 @@
+primary_culture = polar_bears
+religion = atheist
+government = absolute_monarchy
+nationalvalue = nv_order
+civilized = no
+is_releasable_vassal = no

@@ -5,6 +5,7 @@ owner = SHV
 controller = SHV
 add_core = SHV
 
+add_core = HUG # State population marker
 trade_goods = fish
 terrain = urban
 life_rating = 35

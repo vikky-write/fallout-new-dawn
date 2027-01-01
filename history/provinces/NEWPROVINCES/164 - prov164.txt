@@ -4,6 +4,7 @@ owner = WLG
 controller = WLG
 add_core = WLG
 
+add_core = TIN # State population marker
 trade_goods = iron
 terrain = mountain
 life_rating = 20

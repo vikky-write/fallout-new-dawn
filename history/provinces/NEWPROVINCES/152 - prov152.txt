@@ -3,6 +3,7 @@
 owner = NCR
 controller = NCR
 
+add_core = SMA # State population marker
 trade_goods = scrap
 terrain = hills
 life_rating = 20

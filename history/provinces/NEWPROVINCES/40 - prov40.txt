@@ -4,6 +4,7 @@ owner = NCR
 controller = NCR
 add_core = NCR
 
+add_core = SMA # State population marker
 trade_goods = grain
 terrain = farmlands
 life_rating = 35

@@ -1,8 +1,9 @@
 #Made with Vic2 Map Maker Tool by Dotdot :) 
-owner = NCR
-controller = NCR
-add_core = NCR
+owner = VCT
+controller = VCT
+add_core = VCT
 
+add_core = MED # State population marker
 trade_goods = timber
 terrain = woods
 life_rating = 25

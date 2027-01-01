@@ -4,6 +4,7 @@ owner = DNV
 controller = DNV
 add_core = DNV
 
+add_core = MED # State population marker
 trade_goods = wool
 terrain = steppe
 life_rating = 25

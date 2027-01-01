@@ -4,6 +4,7 @@ owner = LEG
 controller = LEG
 add_core = LEG
 
+add_core = MED # State population marker
 trade_goods = cattle
 terrain = desert
 life_rating = 20

@@ -4,6 +4,7 @@ owner = DNV
 controller = DNV
 add_core = DNV
 
+add_core = SMA # State population marker
 trade_goods = cattle
 terrain = plains
 life_rating = 25

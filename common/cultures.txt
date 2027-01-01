@@ -2598,6 +2598,16 @@ wasteland_cultures = {
         first_names = { Aaron Ada Alex Alma Ben Caleb Clara Daniel David Eli Eva Grace Henry Jack James Jesse Jonah Julia Lee Leo Max Nora Ray Sam Thomas Will }
         last_names = { Baker Bell Brooks Cole Cruz Davis Flores Garcia Grant Gray Hill Jones King Lee Lopez Miller Morgan Parker Reed Rivera Smith Stone Taylor Walker Young }
     }
+    vault_dweller = {
+        color = { 123 135 189 }
+        first_names = { Aaron Ada Alex Alma Ben Caleb Clara Daniel David Eli Eva Grace Henry Jack James Jesse Jonah Julia Lee Leo Max Nora Ray Sam Thomas Will }
+        last_names = { Baker Bell Brooks Cole Cruz Davis Flores Garcia Grant Gray Hill Jones King Lee Lopez Miller Morgan Parker Reed Rivera Smith Stone Taylor Walker Young }
+    }
+    ghoul = {
+        color = { 140 158 81 }
+        first_names = { Aaron Ada Alex Alma Ben Caleb Clara Daniel David Eli Eva Grace Henry Jack James Jesse Jonah Julia Lee Leo Max Nora Ray Sam Thomas Will }
+        last_names = { Baker Bell Brooks Cole Cruz Davis Flores Garcia Grant Gray Hill Jones King Lee Lopez Miller Morgan Parker Reed Rivera Smith Stone Taylor Walker Young }
+    }
     west_coast_tribal = {
         color = { 103 154 82 }
         first_names = { Aaron Ada Alex Alma Ben Caleb Clara Daniel David Eli Eva Grace Henry Jack James Jesse Jonah Julia Lee Leo Max Nora Ray Sam Thomas Will }

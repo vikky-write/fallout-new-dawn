@@ -1,0 +1,542 @@
+# Player utilities adapted from IGoR_puir, including PDM subject release.
+political_decisions = {
+    show_extra_decisions = {
+        alert = yes
+        picture = lightbulb_off
+        potential = {
+            NOT = { has_country_flag = show_ex_decisions }
+            ai = no
+        }
+        allow = {
+        }
+        effect = {
+            set_country_flag = show_ex_decisions
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    hide_extra_decisions = {
+        alert = no
+        picture = lightbulb_on
+        potential = {
+            has_country_flag = show_ex_decisions
+            ai = no
+        }
+        allow = {
+        }
+        effect = {
+            clr_country_flag = show_ex_decisions
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    z1manage_grants = {
+        picture = latin_monetary_union
+        alert = no
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+        }
+        allow = {
+            ai = no
+            NOT = { has_country_modifier = requested_grant }
+        }
+        effect = {
+            country_event = { id = 91400 days = 0 }
+            add_country_modifier = { name = requested_grant duration = 7 }
+        }
+    }
+
+    change_tech_school_on = {
+        alert = yes
+        picture = lightbulb_off
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            NOT = { has_country_flag = tech_school_change }
+            civilized = yes
+        }
+        allow = {
+            NOT = { has_country_modifier = academic_confusion }
+            NOT = { num_of_revolts = 1 }
+        }
+        effect = { set_country_flag = tech_school_change }
+        ai_will_do = { factor = 0 }
+    }
+
+    change_tech_school_off = {
+        alert = no
+        picture = lightbulb_on
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = tech_school_change
+        }
+        allow = { }
+        effect = { clr_country_flag = tech_school_change }
+        ai_will_do = { factor = 0 }
+    }
+
+    switch_to_army_tech = {
+        alert = no
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = tech_school_change
+            NOT = { tech_school = army_tech_school }
+        }
+        allow = {
+            NOT = {
+                tech_school = prussian_tech_school
+                has_country_modifier = academic_confusion
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = academic_confusion
+                duration = 5475
+            }
+            tech_school = army_tech_school
+            clr_country_flag = tech_school_change
+        }
+    }
+
+    switch_to_navy_tech = {
+        alert = no
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = tech_school_change
+            NOT = { tech_school = naval_tech_school }
+        }
+        allow = {
+            NOT = {
+                tech_school = prussian_tech_school
+                has_country_modifier = academic_confusion
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = academic_confusion
+                duration = 5475
+            }
+            tech_school = naval_tech_school
+            clr_country_flag = tech_school_change
+        }
+    }
+
+    switch_to_culture_tech = {
+        alert = no
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = tech_school_change
+            NOT = { tech_school = culture_tech_school }
+        }
+        allow = {
+            NOT = {
+                tech_school = prussian_tech_school
+                has_country_modifier = academic_confusion
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = academic_confusion
+                duration = 5475
+            }
+            tech_school = culture_tech_school
+            clr_country_flag = tech_school_change
+        }
+    }
+
+    switch_to_trade_tech = {
+        alert = no
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = tech_school_change
+            NOT = { tech_school = commerce_tech_school }
+        }
+        allow = {
+            NOT = {
+                tech_school = prussian_tech_school
+                has_country_modifier = academic_confusion
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = academic_confusion
+                duration = 5475
+            }
+            tech_school = commerce_tech_school
+            clr_country_flag = tech_school_change
+        }
+    }
+
+    switch_to_industry_tech = {
+        alert = no
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = tech_school_change
+            NOT = { tech_school = industrial_tech_school }
+        }
+        allow = {
+            NOT = {
+                tech_school = prussian_tech_school
+                has_country_modifier = academic_confusion
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = academic_confusion
+                duration = 5475
+            }
+            tech_school = industrial_tech_school
+            clr_country_flag = tech_school_change
+        }
+    }
+
+    switch_to_traditional_academic = {
+        alert = no
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = tech_school_change
+            NOT = { tech_school = traditional_academic }
+        }
+        allow = {
+            NOT = {
+                has_country_modifier = academic_confusion
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = academic_confusion
+                duration = 5475
+            }
+            tech_school = traditional_academic
+            clr_country_flag = tech_school_change
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    change_national_value_on = {
+        alert = yes
+        picture = lightbulb_off
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            NOT = { has_country_flag = nv_change }
+        }
+        allow = {
+            NOT = { has_country_modifier = national_confusion }
+            war = no
+            NOT = { num_of_revolts = 1 }
+        }
+        effect = { set_country_flag = nv_change }
+        ai_will_do = { factor = 0 }
+    }
+
+    change_national_value_off = {
+        alert = no
+        picture = lightbulb_on
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = nv_change
+        }
+        allow = { }
+        effect = { clr_country_flag = nv_change }
+        ai_will_do = { factor = 0 }
+    }
+
+    switch_to_diplomacy = {
+        picture = switch_to_diplomacy
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            NOT = { nationalvalue = nv_diplomacy }
+            has_country_flag = nv_change
+        }
+        allow = {
+            war = no
+            NOT = { has_country_modifier = national_confusion }
+            NOT = { num_of_revolts = 1 }
+        }
+        effect = {
+            clr_country_flag = nv_change
+            set_country_flag = switched_nv
+            nationalvalue = nv_diplomacy
+            add_country_modifier = {
+                name = national_confusion
+                duration = 1825
+            }
+            any_pop = {
+                scaled_militancy = {
+                    ideology = reactionary
+                    factor = 3
+                }
+                scaled_militancy = {
+                    ideology = conservative
+                    factor = 2
+                }
+                scaled_militancy = {
+                    ideology = liberal
+                    factor = -2
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    switch_to_education = {
+        picture = switch_to_education
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            NOT = { nationalvalue = nv_education }
+            has_country_flag = nv_change
+        }
+        allow = {
+            war = no
+            NOT = { has_country_modifier = national_confusion }
+            NOT = { num_of_revolts = 1 }
+        }
+        effect = {
+            clr_country_flag = nv_change
+            set_country_flag = switched_nv
+            nationalvalue = nv_education
+            add_country_modifier = {
+                name = national_confusion
+                duration = 1825
+            }
+            any_pop = {
+                scaled_militancy = {
+                    ideology = reactionary
+                    factor = 3
+                }
+                scaled_militancy = {
+                    ideology = conservative
+                    factor = 2
+                }
+                scaled_militancy = {
+                    ideology = liberal
+                    factor = -2
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    switch_to_order = {
+        picture = switch_to_order
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            NOT = { nationalvalue = nv_order }
+            has_country_flag = nv_change
+        }
+        allow = {
+            war = no
+            NOT = { has_country_modifier = national_confusion }
+            NOT = { num_of_revolts = 1 }
+        }
+        effect = {
+            clr_country_flag = nv_change
+            set_country_flag = switched_nv
+            nationalvalue = nv_order
+            add_country_modifier = {
+                name = national_confusion
+                duration = 1825
+            }
+            any_pop = {
+                scaled_militancy = {
+                    ideology = reactionary
+                    factor = 3
+                }
+                scaled_militancy = {
+                    ideology = conservative
+                    factor = 2
+                }
+                scaled_militancy = {
+                    ideology = liberal
+                    factor = -2
+                }
+            }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    switch_to_production = {
+        picture = switch_to_productivity
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            NOT = { nationalvalue = nv_productivity }
+            has_country_flag = nv_change
+        }
+        allow = {
+            war = no
+            NOT = { has_country_modifier = national_confusion }
+            NOT = { num_of_revolts = 1 }
+        }
+        effect = {
+            clr_country_flag = nv_change
+            set_country_flag = switched_nv
+            nationalvalue = nv_productivity
+            add_country_modifier = {
+                name = national_confusion
+                duration = 1825
+            }
+            any_pop = {
+                scaled_militancy = {
+                    ideology = reactionary
+                    factor = 3
+                }
+                scaled_militancy = {
+                    ideology = conservative
+                    factor = 2
+                }
+                scaled_militancy = {
+                    ideology = liberal
+                    factor = -2
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    switch_to_equality = {
+        picture = switch_to_equality
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            NOT = { nationalvalue = nv_equality }
+            has_country_flag = nv_change
+        }
+        allow = {
+            war = no
+            NOT = { has_country_modifier = national_confusion }
+            NOT = { num_of_revolts = 1 }
+        }
+        effect = {
+            clr_country_flag = nv_change
+            set_country_flag = switched_nv
+            nationalvalue = nv_equality
+            add_country_modifier = {
+                name = national_confusion
+                duration = 1825
+            }
+            any_pop = {
+                scaled_militancy = {
+                    ideology = reactionary
+                    factor = 3
+                }
+                scaled_militancy = {
+                    ideology = conservative
+                    factor = 2
+                }
+                scaled_militancy = {
+                    ideology = liberal
+                    factor = -2
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    gtfo_on = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            num_of_vassals_no_substates = 1 NOT = { has_country_flag = gtfo } } allow = { } effect = { set_country_flag = gtfo } }
+
+    gtfo_off = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo } allow = { } effect = { clr_country_flag = gtfo } }
+
+    gtfo_A80 = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo A80 = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = A80 diplomatic_influence = { who = A80 value = -100 } } }
+
+    gtfo_BO1 = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo BO1 = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = BO1 diplomatic_influence = { who = BO1 value = -100 } } }
+
+    gtfo_DNV = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo DNV = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = DNV diplomatic_influence = { who = DNV value = -100 } } }
+
+    gtfo_ENC = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo ENC = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = ENC diplomatic_influence = { who = ENC value = -100 } } }
+
+    gtfo_KHA = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo KHA = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = KHA diplomatic_influence = { who = KHA value = -100 } } }
+
+    gtfo_LEG = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo LEG = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = LEG diplomatic_influence = { who = LEG value = -100 } } }
+
+    gtfo_NCA = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo NCA = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = NCA diplomatic_influence = { who = NCA value = -100 } } }
+
+    gtfo_NCR = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo NCR = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = NCR diplomatic_influence = { who = NCR value = -100 } } }
+
+    gtfo_NVG = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo NVG = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = NVG diplomatic_influence = { who = NVG value = -100 } } }
+
+    gtfo_SHV = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo SHV = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = SHV diplomatic_influence = { who = SHV value = -100 } } }
+
+    gtfo_WLG = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo WLG = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = WLG diplomatic_influence = { who = WLG value = -100 } } }
+
+    gtfo_ZIO = { picture = gtfo alert = no potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            has_country_flag = gtfo ZIO = { vassal_of = THIS NOT = { substate_of = THIS } } } allow = { } effect = { release_vassal = ZIO diplomatic_influence = { who = ZIO value = -100 } } }
+
+    bureaucrats_fix = {
+        picture = unite_the_principalities
+        potential = {
+            ai = no
+            has_country_flag = show_ex_decisions
+            NOT = { has_country_modifier = bureaucrats_fix_cooldown }
+        }
+        allow = {
+        }
+        effect = {
+            country_event = 40404040
+            add_country_modifier = {
+                name = bureaucrats_fix_cooldown
+                duration = 3650
+            }
+        }
+    }
+}

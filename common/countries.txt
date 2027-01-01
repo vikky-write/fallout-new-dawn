@@ -12,6 +12,16 @@ NVG		= "countries/New Vegas.txt"
 SHV		= "countries/The Shi.txt"
 WLG		= "countries/White Legs.txt"
 ZIO		= "countries/Tribes of Zion.txt"
+# IGoR_puir population markers. Never assign territory.
+TIN = "countries/Tiny State.txt"
+SMA = "countries/Small State.txt"
+MED = "countries/Medium State.txt"
+LRG = "countries/Large State.txt"
+HUG = "countries/Huge State.txt"
+
+ASC = "countries/Autonomous States of South California.txt"
+VCT = "countries/Vault City.txt"
+
 # Special countries...
 REB 	= 	"countries/rebels.txt"
 

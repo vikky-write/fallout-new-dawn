@@ -1,0 +1,44 @@
+army = {
+	name = "South California Army"
+	location = 74
+	regiment = {
+		name = "South California Troopers 1"
+		type = irregular
+		home = 74
+	}
+	regiment = {
+		name = "South California Troopers 2"
+		type = irregular
+		home = 74
+	}
+	regiment = {
+		name = "South California Troopers 3"
+		type = irregular
+		home = 59
+	}
+	regiment = {
+		name = "South California Troopers 4"
+		type = irregular
+		home = 69
+	}
+	regiment = {
+		name = "South California Troopers 5"
+		type = irregular
+		home = 85
+	}
+	regiment = {
+		name = "South California Motorized Raiders 1"
+		type = motorized_raider
+		home = 94
+	}
+	regiment = {
+		name = "South California Motorized Raiders 2"
+		type = motorized_raider
+		home = 94
+	}
+	regiment = {
+		name = "South California Motorized Raiders 3"
+		type = motorized_raider
+		home = 86
+	}
+}

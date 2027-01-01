@@ -4,6 +4,7 @@ owner = NCR
 controller = NCR
 add_core = NCR
 
+add_core = LRG # State population marker
 trade_goods = cattle
 terrain = desert
 life_rating = 15

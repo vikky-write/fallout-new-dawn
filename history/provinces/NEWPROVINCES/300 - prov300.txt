@@ -4,6 +4,7 @@ owner = LEG
 controller = LEG
 add_core = LEG
 
+add_core = LRG # State population marker
 trade_goods = fruit
 terrain = urban
 life_rating = 30

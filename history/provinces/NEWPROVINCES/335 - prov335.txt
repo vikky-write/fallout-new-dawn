@@ -4,6 +4,7 @@ owner = DNV
 controller = DNV
 add_core = DNV
 
+add_core = LRG # State population marker
 trade_goods = grain
 terrain = farmlands
 life_rating = 30

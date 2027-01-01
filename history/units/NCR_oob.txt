@@ -1,3 +1,20 @@
+# Starting sphere of influence
+ASC = {
+	value = 0
+	level = 5
+	influence_value = 25
+}
+VCT = {
+	value = 0
+	level = 5
+	influence_value = 25
+}
+NVG = {
+	value = 0
+	level = 5
+	influence_value = 25
+}
+
 leader = {
 	name = "Chief Hanlon"
 	date = 1836.1.1
@@ -103,12 +120,12 @@ army = {
 	regiment = {
 		name = "NCR Troopers 14"
 		type = irregular
-		home = 63
+		home = 65
 	}
 	regiment = {
 		name = "NCR Troopers 15"
 		type = irregular
-		home = 59
+		home = 66
 	}
 }
 
@@ -123,7 +140,7 @@ army = {
 	regiment = {
 		name = "NCR Irregulars 2"
 		type = infantry
-		home = 121
+		home = 109
 	}
 	regiment = {
 		name = "NCR Irregulars 3"
@@ -133,42 +150,12 @@ army = {
 	regiment = {
 		name = "NCR Irregulars 4"
 		type = infantry
-		home = 116
+		home = 100
 	}
 	regiment = {
 		name = "NCR Irregulars 5"
 		type = infantry
 		home = 139
-	}
-}
-
-army = {
-	name = "NCR Army 5"
-	location = 68
-	regiment = {
-		name = "NCR Irregulars 6"
-		type = infantry
-		home = 68
-	}
-	regiment = {
-		name = "NCR Irregulars 7"
-		type = infantry
-		home = 68
-	}
-	regiment = {
-		name = "NCR Irregulars 8"
-		type = infantry
-		home = 69
-	}
-	regiment = {
-		name = "NCR Irregulars 9"
-		type = infantry
-		home = 66
-	}
-	regiment = {
-		name = "NCR Irregulars 10"
-		type = infantry
-		home = 65
 	}
 }
 
@@ -198,6 +185,6 @@ army = {
 	regiment = {
 		name = "NCR Rangers 5"
 		type = guard
-		home = 110
+		home = 98
 	}
 }

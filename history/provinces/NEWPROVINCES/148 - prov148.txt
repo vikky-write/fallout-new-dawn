@@ -4,6 +4,7 @@ owner = NCR
 controller = NCR
 add_core = BO1
 
+add_core = SMA # State population marker
 trade_goods = energy_cells
 terrain = hills
 life_rating = 25

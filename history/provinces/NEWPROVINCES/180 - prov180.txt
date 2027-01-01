@@ -2,6 +2,7 @@
 owner = LEG
 controller = LEG
 add_core = LEG
+add_core = MED # State population marker
 trade_goods = wool
 terrain = hills
 life_rating = 20
